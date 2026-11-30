@@ -1,0 +1,1242 @@
+{
+ "source": "Spilo-product-import.xlsx › კატეგორიები",
+ "paths": {
+  "Beauty": {
+   "node": "beauty-care",
+   "match": "exact",
+   "brand": null
+  },
+  "Beauty › თმის მოვლა & სტაილერი": {
+   "node": "hair-care-tech",
+   "match": "exact",
+   "brand": null
+  },
+  "Beauty › თმის მოვლა & სტაილერი › Dyson Airwrap Multi-styler": {
+   "node": "hair-care-tech",
+   "match": "exact",
+   "brand": "dyson"
+  },
+  "Beauty › თმის მოვლა & სტაილერი › Dyson Supersonic Hair Dryer": {
+   "node": "hair-care-tech",
+   "match": "exact",
+   "brand": "dyson"
+  },
+  "Beauty › თმის მოვლა & სტაილერი › Philips MoistureProtect Straightener": {
+   "node": "hair-care-tech",
+   "match": "exact",
+   "brand": "philips"
+  },
+  "Beauty › პირადი ჰიგიენა & მოვლა": {
+   "node": "personal-hygiene",
+   "match": "exact",
+   "brand": null
+  },
+  "Beauty › პირადი ჰიგიენა & მოვლა › Braun Series 9 Shavers & Trimmers": {
+   "node": "shavers-trimmers",
+   "match": "exact",
+   "brand": "braun"
+  },
+  "Beauty › პირადი ჰიგიენა & მოვლა › Philips Sonicare Toothbrushes": {
+   "node": "personal-hygiene",
+   "match": "exact",
+   "brand": "philips"
+  },
+  "Gaming": {
+   "node": "gaming",
+   "match": "exact",
+   "brand": null
+  },
+  "Gaming › სათამაშო კონსოლები": {
+   "node": "consoles",
+   "match": "exact",
+   "brand": null
+  },
+  "Gaming › სათამაშო კონსოლები › PlayStation 5 Slim & Digital": {
+   "node": "playstation-xbox",
+   "match": "exact",
+   "brand": "sony"
+  },
+  "Gaming › სათამაშო კონსოლები › Xbox Series X & Series S": {
+   "node": "playstation-xbox",
+   "match": "exact",
+   "brand": "microsoft"
+  },
+  "Gaming › სათამაშო კონსოლები › Nintendo Switch OLED": {
+   "node": "consoles",
+   "match": "exact",
+   "brand": "nintendo"
+  },
+  "Gaming › გეიმინგ აქსესუარები": {
+   "node": "controllers",
+   "match": "exact",
+   "brand": null
+  },
+  "Gaming › გეიმინგ აქსესუარები › DualSense & Xbox Controllers": {
+   "node": "controllers",
+   "match": "exact",
+   "brand": null
+  },
+  "Gaming › გეიმინგ აქსესუარები › SteelSeries & Razer Headsets": {
+   "node": "gaming-headsets",
+   "match": "exact",
+   "brand": null
+  },
+  "TV | მონიტორები": {
+   "node": "tv-audio-video",
+   "match": "exact",
+   "brand": null
+  },
+  "TV | მონიტორები › ტელევიზორები": {
+   "node": "tvs",
+   "match": "exact",
+   "brand": null
+  },
+  "TV | მონიტორები › ტელევიზორები › Samsung QLED & Neo QLED TV": {
+   "node": "tvs",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "TV | მონიტორები › ტელევიზორები › LG OLED 4K Smart TV": {
+   "node": "tvs",
+   "match": "exact",
+   "brand": "lg"
+  },
+  "TV | მონიტორები › ტელევიზორები › Xiaomi TV Max & A Pro": {
+   "node": "tvs",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "TV | მონიტორები › გეიმინგ მონიტორები": {
+   "node": "gaming-monitors",
+   "match": "exact",
+   "brand": null
+  },
+  "TV | მონიტორები › გეიმინგ მონიტორები › Samsung Odyssey 240Hz": {
+   "node": "gaming-monitors",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "TV | მონიტორები › გეიმინგ მონიტორები › Dell XPS & Alienware Monitors": {
+   "node": "gaming-monitors",
+   "match": "exact",
+   "brand": "dell"
+  },
+  "TV | მონიტორები › გეიმინგ მონიტორები › ASUS ROG Swift Gaming Monitors": {
+   "node": "gaming-monitors",
+   "match": "exact",
+   "brand": "asus"
+  },
+  "აუდიო სისტემა": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ბრენდები": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ბრენდები › Apple": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "აუდიო სისტემა › ბრენდები › Samsung": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "აუდიო სისტემა › ბრენდები › Xiaomi": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "აუდიო სისტემა › ბრენდები › JBL": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "jbl"
+  },
+  "აუდიო სისტემა › ბრენდები › Sony": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "sony"
+  },
+  "აუდიო სისტემა › ბრენდები › Bose": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "bose"
+  },
+  "აუდიო სისტემა › ბრენდები › Beats": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "beats"
+  },
+  "აუდიო სისტემა › ბრენდები › Realme": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "realme"
+  },
+  "აუდიო სისტემა › ბრენდები › Marshall": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": "marshall"
+  },
+  "აუდიო სისტემა › ყურსასმენები": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ყურსასმენები › Headphones": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ყურსასმენები › Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ყურსასმენები › Earphones": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ყურსასმენები › Gaming": {
+   "node": "gaming-headsets",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ყურსასმენები › სპორტული": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › ყურსასმენები › საბავშვო": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აუდიო ტექნიკა": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აუდიო ტექნიკა › პორტატული დინამიკები": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აუდიო ტექნიკა › სახლის დინამიკები": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აუდიო ტექნიკა › ფირსაკრავები": {
+   "node": "vinyl",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აუდიო ტექნიკა › სმარტ ასისტენტები": {
+   "node": "speakers-audio",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აუდიო ტექნიკა › Soundbar": {
+   "node": "soundbars",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › მიკროფონები": {
+   "node": "music-audio-tech",
+   "match": "approximate",
+   "brand": null,
+   "note": "No microphones category; filed under Music › Audio equipment"
+  },
+  "აუდიო სისტემა › მიკროფონები › სტრიმინგ მიკროფონები": {
+   "node": "music-audio-tech",
+   "match": "approximate",
+   "brand": null,
+   "note": "No microphones category; filed under Music › Audio equipment"
+  },
+  "აუდიო სისტემა › მიკროფონები › გეიმინგ მიკროფონები": {
+   "node": "music-audio-tech",
+   "match": "approximate",
+   "brand": null,
+   "note": "No microphones category; filed under Music › Audio equipment"
+  },
+  "აუდიო სისტემა › მიკროფონები › ლაველური მიკროფონები": {
+   "node": "music-audio-tech",
+   "match": "approximate",
+   "brand": null,
+   "note": "No microphones category; filed under Music › Audio equipment"
+  },
+  "აუდიო სისტემა › მიკროფონები › უსადენო მიკროფონები": {
+   "node": "music-audio-tech",
+   "match": "approximate",
+   "brand": null,
+   "note": "No microphones category; filed under Music › Audio equipment"
+  },
+  "აუდიო სისტემა › მიკროფონები › ფოტოაპარატის მიკროფონები": {
+   "node": "music-audio-tech",
+   "match": "approximate",
+   "brand": null,
+   "note": "No microphones category; filed under Music › Audio equipment"
+  },
+  "აუდიო სისტემა › აქსესუარები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აქსესუარები › Power Banks": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აქსესუარები › დენის დამაგრძელებლები": {
+   "node": "ups-power",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აქსესუარები › კაბელები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › აქსესუარები › უსადენო დამტენები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Apple Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Samsung Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Anker Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Spigen Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Belkin Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Ugreen Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Xiaomi adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აუდიო სისტემა › დამტენი ადაპტერი › Baseus Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "აქსესუარები": {
+   "node": "phones-gadgets",
+   "match": "approximate",
+   "brand": null,
+   "note": "General accessories; filed under Phones and gadgets"
+  },
+  "აქსესუარები › ყოველდღიური აქსესუარები": {
+   "node": "organizers",
+   "match": "approximate",
+   "brand": null,
+   "note": "No bags category; filed under Home › Organizers"
+  },
+  "აქსესუარები › ყოველდღიური აქსესუარები › Thule & Baseus ლეპტოპის ზურგჩანთები": {
+   "node": "organizers",
+   "match": "approximate",
+   "brand": null,
+   "note": "No bags category; filed under Home › Organizers"
+  },
+  "აქსესუარები › ყოველდღიური აქსესუარები › საფულეები & საკაბელო ორგანაიზერები": {
+   "node": "organizers",
+   "match": "approximate",
+   "brand": null,
+   "note": "No bags category; filed under Home › Organizers"
+  },
+  "ბავშვებისთვის": {
+   "node": "kids",
+   "match": "exact",
+   "brand": null
+  },
+  "გეიმინგ აქსესუარები": {
+   "node": "controllers",
+   "match": "exact",
+   "brand": null
+  },
+  "ვებკამერები": {
+   "node": "office-equipment",
+   "match": "approximate",
+   "brand": null,
+   "note": "No webcams category; filed under Computers › Office equipment"
+  },
+  "თმის მოვლა": {
+   "node": "hair-care-tech",
+   "match": "exact",
+   "brand": null
+  },
+  "კამერები": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no photo / camera category"
+  },
+  "კლავიატურები": {
+   "node": "office-keyboards-mice",
+   "match": "exact",
+   "brand": null
+  },
+  "ლეპტოპები | IT": {
+   "node": "laptops",
+   "match": "exact",
+   "brand": null
+  },
+  "ლეპტოპები | IT › ბრენდები": {
+   "node": "laptops",
+   "match": "exact",
+   "brand": null
+  },
+  "ლეპტოპები | IT › ბრენდები › Apple MacBook Air & Pro": {
+   "node": "laptops",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "ლეპტოპები | IT › ბრენდები › ASUS ROG & TUF Gaming": {
+   "node": "gaming-laptops-pcs",
+   "match": "exact",
+   "brand": "asus"
+  },
+  "ლეპტოპები | IT › ბრენდები › Lenovo Legion & IdeaPad": {
+   "node": "laptops",
+   "match": "exact",
+   "brand": "lenovo"
+  },
+  "ლეპტოპები | IT › ბრენდები › Dell XPS & Latitude": {
+   "node": "laptops",
+   "match": "exact",
+   "brand": "dell"
+  },
+  "ლეპტოპები | IT › ლეპტოპის აქსესუარები": {
+   "node": "laptops",
+   "match": "approximate",
+   "brand": null,
+   "note": "No laptop accessories category; filed under Laptops"
+  },
+  "ლეპტოპები | IT › ლეპტოპის აქსესუარები › ლეპტოპის ჩანთები & შალითები": {
+   "node": "laptops",
+   "match": "approximate",
+   "brand": null,
+   "note": "No laptop accessories category; filed under Laptops"
+  },
+  "ლეპტოპები | IT › ლეპტოპის აქსესუარები › Type-C ჰაბები & სადგურები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მანქანის აქსესუარები": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no car accessories category"
+  },
+  "მანქანის აქსესუარები › ავტო ელექტრონიკა": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no car accessories category"
+  },
+  "მანქანის აქსესუარები › ავტო ელექტრონიკა › 70mai & Xiaomi DVR ვიდეორეგისტრატორები": {
+   "node": null,
+   "match": "none",
+   "brand": "xiaomi",
+   "note": "The new tree has no car accessories category"
+  },
+  "მანქანის აქსესუარები › ავტო ელექტრონიკა › Baseus FM ტრანსმიტერები & დამტენები": {
+   "node": null,
+   "match": "none",
+   "brand": "baseus",
+   "note": "The new tree has no car accessories category"
+  },
+  "მანქანის აქსესუარები › ავტო ჰოლდერები & მტვერსასრუტები": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no car accessories category"
+  },
+  "მანქანის აქსესუარები › ავტო ჰოლდერები & მტვერსასრუტები › Baseus MagSafe Car Mounts": {
+   "node": null,
+   "match": "none",
+   "brand": "baseus",
+   "note": "The new tree has no car accessories category"
+  },
+  "მანქანის აქსესუარები › ავტო ჰოლდერები & მტვერსასრუტები › პორტატული ავტო მტვერსასრუტები": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no car accessories category"
+  },
+  "მაუსები": {
+   "node": "office-keyboards-mice",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › მობილურის ბრენდები": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › მობილურის ბრენდები › Apple": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "მობილურები › მობილურის ბრენდები › Samsung": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მობილურები › მობილურის ბრენდები › Xiaomi": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › მობილურის ბრენდები › Poco": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "poco"
+  },
+  "მობილურები › მობილურის ბრენდები › Vivo": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "vivo"
+  },
+  "მობილურები › მობილურის ბრენდები › Google": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "google"
+  },
+  "მობილურები › მობილურის ბრენდები › Nothing": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "nothing"
+  },
+  "მობილურები › მობილურის ბრენდები › OnePlus": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "oneplus"
+  },
+  "მობილურები › მობილურის ბრენდები › Realme": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "realme"
+  },
+  "მობილურები › მობილურის ბრენდები › Oppo": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "oppo"
+  },
+  "მობილურები › მობილურის ბრენდები › ZTE": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "zte"
+  },
+  "მობილურები › მობილურის ბრენდები › Motorola": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "motorola"
+  },
+  "მობილურები › მობილურის ბრენდები › Blackview": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": "blackview"
+  },
+  "მობილურები › უსადენო დამტენები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › უსადენო დამტენები › Apple": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "მობილურები › უსადენო დამტენები › Samsung": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მობილურები › უსადენო დამტენები › Xiaomi": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › უსადენო დამტენები › Ugreen": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "ugreen"
+  },
+  "მობილურები › უსადენო დამტენები › Belkin": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "belkin"
+  },
+  "მობილურები › უსადენო დამტენები › Havit": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "havit"
+  },
+  "მობილურები › უსადენო დამტენები › Hoco": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "hoco"
+  },
+  "მობილურები › უსადენო დამტენები › Anker": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "anker"
+  },
+  "მობილურები › ყურსასმენები Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › ყურსასმენები Buds › Apple Airpods": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "მობილურები › ყურსასმენები Buds › Galaxy Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მობილურები › ყურსასმენები Buds › Xiaomi Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › ყურსასმენები Buds › Sony Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "sony"
+  },
+  "მობილურები › ყურსასმენები Buds › Nothing Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "nothing"
+  },
+  "მობილურები › ყურსასმენები Buds › Realme Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › ყურსასმენები Buds › JBL Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "jbl"
+  },
+  "მობილურები › ყურსასმენები Buds › OnePlus Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "oneplus"
+  },
+  "მობილურები › ყურსასმენები Buds › Marshall Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "marshall"
+  },
+  "მობილურები › ყურსასმენები Buds › Motorola Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": "motorola"
+  },
+  "მობილურები › ყურსასმენები Buds › Vivo Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › ყურსასმენები Buds › Buds-ის აქსესუარები": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › ყურსასმენები Buds › Airpods-ის ქეისები": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › ყურსასმენები Buds › Bose Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › ყურსასმენები Buds › ყურსასმენები - Buds": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › დამტენი ადაპტერი": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › დამტენი ადაპტერი › Apple Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "მობილურები › დამტენი ადაპტერი › Samsung Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მობილურები › დამტენი ადაპტერი › Anker Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "anker"
+  },
+  "მობილურები › დამტენი ადაპტერი › Spigen Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "spigen"
+  },
+  "მობილურები › დამტენი ადაპტერი › Belkin Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "belkin"
+  },
+  "მობილურები › დამტენი ადაპტერი › Ugreen Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "ugreen"
+  },
+  "მობილურები › დამტენი ადაპტერი › Xiaomi adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › დამტენი ადაპტერი › Baseus Adapter": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "baseus"
+  },
+  "მობილურები › მობილურის ჩასადებები": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › მობილურის ჩასადებები › For Google": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "google"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Realme": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "realme"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Apple": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Samsung": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Honor": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "honor"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Xiaomi": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Oppo": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "oppo"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Motorola": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "motorola"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Nothing": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "nothing"
+  },
+  "მობილურები › მობილურის ჩასადებები › For Oneplus": {
+   "node": "phone-cases",
+   "match": "exact",
+   "brand": "oneplus"
+  },
+  "მობილურები › მობილურის აქსესუარები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › ეკრანის დამცავები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › მობილურის სტაბილიზატორები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › კონექტორები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › მობილურის აქსესუარები › კაბელები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › მობილურის აქსესუარები › სათამაშო ტრიგერები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › მეხსიერების ბარათი": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › მობილურის აქსესუარები › GPS ტრეკერები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › კამერის დამცავები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › სელფის ჯოხები": {
+   "node": "phone-cases",
+   "match": "approximate",
+   "brand": null,
+   "note": "Mixed accessories; filed under Phone cases and protection"
+  },
+  "მობილურები › მობილურის აქსესუარები › OTG ფლეშ მეხსიერებები": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › სმარტ საათები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › სმარტ საათები › Apple Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "მობილურები › სმარტ საათები › Galaxy Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მობილურები › სმარტ საათები › Xiaomi Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › სმარტ საათები › Google Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "google"
+  },
+  "მობილურები › სმარტ საათები › Amazfit Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "amazfit"
+  },
+  "მობილურები › სმარტ საათები › Garmin Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "garmin"
+  },
+  "მობილურები › სმარტ საათები › OnePlus Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "oneplus"
+  },
+  "მობილურები › სმარტ საათები › Nothing Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "nothing"
+  },
+  "მობილურები › სმარტ საათები › საათის აქსესუარები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › სმარტ საათები › Lagenio Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "lagenio"
+  },
+  "მობილურები › Power banks": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": null
+  },
+  "მობილურები › Power banks › Anker": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "anker"
+  },
+  "მობილურები › Power banks › Ugreen": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "ugreen"
+  },
+  "მობილურები › Power banks › Xiaomi": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "მობილურები › Power banks › Lenovo": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "lenovo"
+  },
+  "მობილურები › Power banks › EcoFlow": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "ecoflow"
+  },
+  "მობილურები › Power banks › Belkin": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "belkin"
+  },
+  "მობილურები › Power banks › Samsung": {
+   "node": "chargers-cables",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "მონიტორები": {
+   "node": "monitors",
+   "match": "exact",
+   "brand": null
+  },
+  "მტვერსასრუტები": {
+   "node": "vacuums",
+   "match": "exact",
+   "brand": null
+  },
+  "პლანშეტები": {
+   "node": "tablets",
+   "match": "exact",
+   "brand": null
+  },
+  "სარეცხი მანქანები": {
+   "node": "washing-machines",
+   "match": "exact",
+   "brand": null
+  },
+  "სკუტერები": {
+   "node": "bikes",
+   "match": "approximate",
+   "brand": null,
+   "note": "No e-mobility category; filed under Sports › Bicycles and accessories"
+  },
+  "სკუტერები › ელექტრო სკუტერები": {
+   "node": "bikes",
+   "match": "approximate",
+   "brand": null,
+   "note": "No e-mobility category; filed under Sports › Bicycles and accessories"
+  },
+  "სკუტერები › ელექტრო სკუტერები › Ninebot Segway MAX & F-Series": {
+   "node": "bikes",
+   "match": "approximate",
+   "brand": "ninebot",
+   "note": "No e-mobility category; filed under Sports › Bicycles and accessories"
+  },
+  "სკუტერები › ელექტრო სკუტერები › Xiaomi Electric Scooter 4 Pro": {
+   "node": "bikes",
+   "match": "approximate",
+   "brand": "xiaomi",
+   "note": "No e-mobility category; filed under Sports › Bicycles and accessories"
+  },
+  "სკუტერები › ელექტრო სკუტერები › Dualtron & Kaabo High Power": {
+   "node": "bikes",
+   "match": "approximate",
+   "brand": "dualtron",
+   "note": "No e-mobility category; filed under Sports › Bicycles and accessories"
+  },
+  "სკუტერები › ჩაფხუტები & დამცავები": {
+   "node": "bikes",
+   "match": "exact",
+   "brand": null
+  },
+  "სკუტერები › ჩაფხუტები & დამცავები › უსაფრთხოების ჩაფხუტები & საკეტები": {
+   "node": "bikes",
+   "match": "exact",
+   "brand": null
+  },
+  "სმარტ საათები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "სმარტ საათები › ბრენდები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "სმარტ საათები › ბრენდები › Apple Watch Series & Ultra": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "სმარტ საათები › ბრენდები › Samsung Galaxy Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "სმარტ საათები › ბრენდები › Xiaomi Smart Band & Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "სმარტ საათები › ბრენდები › Garmin & Huawei Watch": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": "garmin"
+  },
+  "სმარტ საათები › საათის სამაჯურები & დამტენები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "სმარტ საათები › საათის სამაჯურები & დამტენები › სილიკონის & სპორტული სამაჯურები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "სმარტ საათები › საათის სამაჯურები & დამტენები › უსადენო დამტენი კაბელები": {
+   "node": "smartwatches",
+   "match": "exact",
+   "brand": null
+  },
+  "სმარტფონები": {
+   "node": "smartphones",
+   "match": "exact",
+   "brand": null
+  },
+  "ტაბები": {
+   "node": "tablets",
+   "match": "exact",
+   "brand": null
+  },
+  "ტაბები › ბრენდები": {
+   "node": "tablets",
+   "match": "exact",
+   "brand": null
+  },
+  "ტაბები › ბრენდები › Apple iPads": {
+   "node": "tablets",
+   "match": "exact",
+   "brand": "apple"
+  },
+  "ტაბები › ბრენდები › Samsung Galaxy Tab": {
+   "node": "tablets",
+   "match": "exact",
+   "brand": "samsung"
+  },
+  "ტაბები › ბრენდები › Xiaomi Pad & Redmi Pad": {
+   "node": "tablets",
+   "match": "exact",
+   "brand": "xiaomi"
+  },
+  "ტაბები › ტაბის ჩასადებები & სტილუსები": {
+   "node": "tablets",
+   "match": "approximate",
+   "brand": null,
+   "note": "No tablet accessories category; filed under Tablets"
+  },
+  "ტაბები › ტაბის ჩასადებები & სტილუსები › Apple Pencil & Smart Keyboards": {
+   "node": "tablets",
+   "match": "approximate",
+   "brand": "apple",
+   "note": "No tablet accessories category; filed under Tablets"
+  },
+  "ტაბები › ტაბის ჩასადებები & სტილუსები › დამცავი ქეისები & შუშები": {
+   "node": "tablets",
+   "match": "approximate",
+   "brand": null,
+   "note": "No tablet accessories category; filed under Tablets"
+  },
+  "ტანსაცმელი": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no adult clothing category"
+  },
+  "ტელევიზორები": {
+   "node": "tvs",
+   "match": "exact",
+   "brand": null
+  },
+  "ფეხსაცმელი": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no footwear category"
+  },
+  "ფოტო & ვიდეო": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › დრონები & კამერები": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › დრონები & კამერები › DJI Neo, Mini 4 Pro & Air 3": {
+   "node": null,
+   "match": "none",
+   "brand": "dji",
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › დრონები & კამერები › GoPro Hero & Insta360 X4": {
+   "node": null,
+   "match": "none",
+   "brand": "gopro",
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › დრონები & კამერები › Sony Alpha Mirrorless Cameras": {
+   "node": null,
+   "match": "none",
+   "brand": "sony",
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › სტაბილიზატორები & აქსესუარები": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › სტაბილიზატორები & აქსესუარები › DJI Osmo Pocket 3 & Mobile 6": {
+   "node": null,
+   "match": "none",
+   "brand": "dji",
+   "note": "The new tree has no photo / video category"
+  },
+  "ფოტო & ვიდეო › სტაბილიზატორები & აქსესუარები › შტატივები & განათების სინათლე": {
+   "node": null,
+   "match": "none",
+   "brand": null,
+   "note": "The new tree has no photo / video category"
+  },
+  "ყავის აპარატები": {
+   "node": "coffee-machines",
+   "match": "exact",
+   "brand": null
+  },
+  "ყურსასმენები": {
+   "node": "headphones",
+   "match": "exact",
+   "brand": null
+  },
+  "ჭკვიანი სახლი": {
+   "node": "small-appliances",
+   "match": "exact",
+   "brand": null
+  },
+  "ჭკვიანი სახლი › მტვერსასრუტები": {
+   "node": "vacuums",
+   "match": "exact",
+   "brand": null
+  },
+  "ჭკვიანი სახლი › მტვერსასრუტები › Dreame L20 & L10 Ultra": {
+   "node": "vacuums",
+   "match": "exact",
+   "brand": "dreame"
+  },
+  "ჭკვიანი სახლი › მტვერსასრუტები › Dyson V15 Detect & Gen5": {
+   "node": "vacuums",
+   "match": "exact",
+   "brand": "dyson"
+  },
+  "ჭკვიანი სახლი › მტვერსასრუტები › Roborock S8 & Q Revo": {
+   "node": "vacuums",
+   "match": "exact",
+   "brand": "roborock"
+  },
+  "ჭკვიანი სახლი › საყოფაცხოვრებო ჭკვიანი ტექნიკა": {
+   "node": "small-appliances",
+   "match": "exact",
+   "brand": null
+  },
+  "ჭკვიანი სახლი › საყოფაცხოვრებო ჭკვიანი ტექნიკა › Ariete Espresso Coffee Machines": {
+   "node": "coffee-machines",
+   "match": "exact",
+   "brand": "ariete"
+  },
+  "ჭკვიანი სახლი › საყოფაცხოვრებო ჭკვიანი ტექნიკა › Philips Hue Smart Lighting": {
+   "node": "lighting",
+   "match": "exact",
+   "brand": "philips"
+  },
+  "ჭურჭლის სარეცხი": {
+   "node": "dishwashers",
+   "match": "exact",
+   "brand": null
+  },
+  "ჰაერის გამწმენდი": {
+   "node": "heating-cooling",
+   "match": "approximate",
+   "brand": null,
+   "note": "Air purifiers filed under Heating and cooling"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "tbilisi-market",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "import": "node scripts/import-products.mjs",
+    "import:sample": "node scripts/import-products.mjs sample/sample-products.xlsx",
+    "build:staging": "next build",
+    "start:staging": "TM_LOCAL_STAGING=1 COMMERCE_LOCAL_DATA_DIR=.local-data/staging next start -H localhost -p 3118"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^15.3.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0"
+  }
+}

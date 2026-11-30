@@ -1,0 +1,1256 @@
+{
+ "source": "kategoriis_xe.xlsx",
+ "spellingFixes": [
+  [
+   "ქსელური მოწყობილობებ",
+   "ქსელური მოწყობილობები"
+  ],
+  [
+   "გათბობა გაგრილების ტექნიკა",
+   "გათბობა-გაგრილების ტექნიკა"
+  ],
+  [
+   "გარე აქტივობების",
+   "გარე აქტივობები"
+  ],
+  [
+   "მუსიკა და ინსტრუმენტებ",
+   "მუსიკა და ინსტრუმენტები"
+  ],
+  [
+   "ბავშვბის ჰიგიენა და აქსესუარები",
+   "ბავშვის ჰიგიენა და აქსესუარები"
+  ],
+  [
+   "10+ წლი",
+   "10+ წლის"
+  ]
+ ],
+ "notes": [
+  "Client note: “დამზადებულია საქართველოში” (Made in Georgia) may interest customers — shown as a badge when country_of_manufacture is Georgia."
+ ],
+ "nodes": [
+  {
+   "id": "computers",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "კომპიუტერული ტექნიკა",
+    "en": "Computers"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა",
+    "en": "Computers"
+   }
+  },
+  {
+   "id": "laptops",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "ლეპტოპები",
+    "en": "Laptops"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › ლეპტოპები",
+    "en": "Computers › Laptops"
+   }
+  },
+  {
+   "id": "desktop-pcs",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "პერსონალური კომპიუტერები",
+    "en": "Desktop PCs"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › პერსონალური კომპიუტერები",
+    "en": "Computers › Desktop PCs"
+   }
+  },
+  {
+   "id": "monitors",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "მონიტორები",
+    "en": "Monitors"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › მონიტორები",
+    "en": "Computers › Monitors"
+   }
+  },
+  {
+   "id": "pc-components",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "კომპიუტერის კომპონენტები",
+    "en": "PC components"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › კომპიუტერის კომპონენტები",
+    "en": "Computers › PC components"
+   }
+  },
+  {
+   "id": "cpus",
+   "parent": "pc-components",
+   "level": 3,
+   "name": {
+    "ka": "პროცესორები",
+    "en": "Processors"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › კომპიუტერის კომპონენტები › პროცესორები",
+    "en": "Computers › PC components › Processors"
+   }
+  },
+  {
+   "id": "graphics-cards",
+   "parent": "pc-components",
+   "level": 3,
+   "name": {
+    "ka": "ვიდეო ბარათები",
+    "en": "Graphics cards"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › კომპიუტერის კომპონენტები › ვიდეო ბარათები",
+    "en": "Computers › PC components › Graphics cards"
+   }
+  },
+  {
+   "id": "motherboards",
+   "parent": "pc-components",
+   "level": 3,
+   "name": {
+    "ka": "დედა დაფები",
+    "en": "Motherboards"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › კომპიუტერის კომპონენტები › დედა დაფები",
+    "en": "Computers › PC components › Motherboards"
+   }
+  },
+  {
+   "id": "ram",
+   "parent": "pc-components",
+   "level": 3,
+   "name": {
+    "ka": "RAM მეხსიერება",
+    "en": "RAM"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › კომპიუტერის კომპონენტები › RAM მეხსიერება",
+    "en": "Computers › PC components › RAM"
+   }
+  },
+  {
+   "id": "storage",
+   "parent": "pc-components",
+   "level": 3,
+   "name": {
+    "ka": "SSD / HDD დისკები",
+    "en": "SSD / HDD drives"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › კომპიუტერის კომპონენტები › SSD / HDD დისკები",
+    "en": "Computers › PC components › SSD / HDD drives"
+   }
+  },
+  {
+   "id": "printers-scanners",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "პრინტერები და სკანერები",
+    "en": "Printers and scanners"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › პრინტერები და სკანერები",
+    "en": "Computers › Printers and scanners"
+   }
+  },
+  {
+   "id": "networking",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "ქსელური მოწყობილობები",
+    "en": "Networking"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › ქსელური მოწყობილობები",
+    "en": "Computers › Networking"
+   }
+  },
+  {
+   "id": "office-equipment",
+   "parent": "computers",
+   "level": 2,
+   "name": {
+    "ka": "საოფისე ტექნიკა",
+    "en": "Office equipment"
+   },
+   "path": {
+    "ka": "კომპიუტერული ტექნიკა › საოფისე ტექნიკა",
+    "en": "Computers › Office equipment"
+   }
+  },
+  {
+   "id": "phones-gadgets",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "ტელეფონები და გაჯეტები",
+    "en": "Phones and gadgets"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები",
+    "en": "Phones and gadgets"
+   }
+  },
+  {
+   "id": "smartphones",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "სმარტფონები",
+    "en": "Smartphones"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › სმარტფონები",
+    "en": "Phones and gadgets › Smartphones"
+   }
+  },
+  {
+   "id": "tablets",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "პლანშეტები",
+    "en": "Tablets"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › პლანშეტები",
+    "en": "Phones and gadgets › Tablets"
+   }
+  },
+  {
+   "id": "smartwatches",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "სმარტ საათები",
+    "en": "Smartwatches"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › სმარტ საათები",
+    "en": "Phones and gadgets › Smartwatches"
+   }
+  },
+  {
+   "id": "headphones",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "ყურსასმენები",
+    "en": "Headphones"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › ყურსასმენები",
+    "en": "Phones and gadgets › Headphones"
+   }
+  },
+  {
+   "id": "speakers-audio",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "დინამიკები და აუდიო",
+    "en": "Speakers and audio"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › დინამიკები და აუდიო",
+    "en": "Phones and gadgets › Speakers and audio"
+   }
+  },
+  {
+   "id": "chargers-cables",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "დამტენები და კაბელები",
+    "en": "Chargers and cables"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › დამტენები და კაბელები",
+    "en": "Phones and gadgets › Chargers and cables"
+   }
+  },
+  {
+   "id": "phone-cases",
+   "parent": "phones-gadgets",
+   "level": 2,
+   "name": {
+    "ka": "ტელეფონის ქეისები და დამცავები",
+    "en": "Phone cases and protection"
+   },
+   "path": {
+    "ka": "ტელეფონები და გაჯეტები › ტელეფონის ქეისები და დამცავები",
+    "en": "Phones and gadgets › Phone cases and protection"
+   }
+  },
+  {
+   "id": "tv-audio-video",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო",
+    "en": "TV and audio-video"
+   },
+   "path": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო",
+    "en": "TV and audio-video"
+   }
+  },
+  {
+   "id": "tvs",
+   "parent": "tv-audio-video",
+   "level": 2,
+   "name": {
+    "ka": "ტელევიზორები",
+    "en": "TVs"
+   },
+   "path": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო › ტელევიზორები",
+    "en": "TV and audio-video › TVs"
+   }
+  },
+  {
+   "id": "projectors",
+   "parent": "tv-audio-video",
+   "level": 2,
+   "name": {
+    "ka": "პროექტორები",
+    "en": "Projectors"
+   },
+   "path": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო › პროექტორები",
+    "en": "TV and audio-video › Projectors"
+   }
+  },
+  {
+   "id": "home-cinema",
+   "parent": "tv-audio-video",
+   "level": 2,
+   "name": {
+    "ka": "სახლის კინოთეატრები",
+    "en": "Home cinema"
+   },
+   "path": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო › სახლის კინოთეატრები",
+    "en": "TV and audio-video › Home cinema"
+   }
+  },
+  {
+   "id": "soundbars",
+   "parent": "tv-audio-video",
+   "level": 2,
+   "name": {
+    "ka": "საუნდბარები",
+    "en": "Soundbars"
+   },
+   "path": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო › საუნდბარები",
+    "en": "TV and audio-video › Soundbars"
+   }
+  },
+  {
+   "id": "tv-accessories",
+   "parent": "tv-audio-video",
+   "level": 2,
+   "name": {
+    "ka": "TV აქსესუარები",
+    "en": "TV accessories"
+   },
+   "path": {
+    "ka": "ტელევიზორები და აუდიო-ვიდეო › TV აქსესუარები",
+    "en": "TV and audio-video › TV accessories"
+   }
+  },
+  {
+   "id": "appliances",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "საყოფაცხოვრებო ტექნიკა",
+    "en": "Home appliances"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა",
+    "en": "Home appliances"
+   }
+  },
+  {
+   "id": "large-appliances",
+   "parent": "appliances",
+   "level": 2,
+   "name": {
+    "ka": "მსხვილი საყოფაცხოვრებო ტექნიკა",
+    "en": "Large appliances"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მსხვილი საყოფაცხოვრებო ტექნიკა",
+    "en": "Home appliances › Large appliances"
+   }
+  },
+  {
+   "id": "fridges",
+   "parent": "large-appliances",
+   "level": 3,
+   "name": {
+    "ka": "მაცივრები",
+    "en": "Refrigerators"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მსხვილი საყოფაცხოვრებო ტექნიკა › მაცივრები",
+    "en": "Home appliances › Large appliances › Refrigerators"
+   }
+  },
+  {
+   "id": "washing-machines",
+   "parent": "large-appliances",
+   "level": 3,
+   "name": {
+    "ka": "სარეცხი მანქანები",
+    "en": "Washing machines"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მსხვილი საყოფაცხოვრებო ტექნიკა › სარეცხი მანქანები",
+    "en": "Home appliances › Large appliances › Washing machines"
+   }
+  },
+  {
+   "id": "dishwashers",
+   "parent": "large-appliances",
+   "level": 3,
+   "name": {
+    "ka": "ჭურჭლის სარეცხი მანქანები",
+    "en": "Dishwashers"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მსხვილი საყოფაცხოვრებო ტექნიკა › ჭურჭლის სარეცხი მანქანები",
+    "en": "Home appliances › Large appliances › Dishwashers"
+   }
+  },
+  {
+   "id": "small-appliances",
+   "parent": "appliances",
+   "level": 2,
+   "name": {
+    "ka": "მცირე საყოფაცხოვრებო ტექნიკა",
+    "en": "Small appliances"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მცირე საყოფაცხოვრებო ტექნიკა",
+    "en": "Home appliances › Small appliances"
+   }
+  },
+  {
+   "id": "vacuums",
+   "parent": "small-appliances",
+   "level": 3,
+   "name": {
+    "ka": "მტვერსასრუტები",
+    "en": "Vacuum cleaners"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მცირე საყოფაცხოვრებო ტექნიკა › მტვერსასრუტები",
+    "en": "Home appliances › Small appliances › Vacuum cleaners"
+   }
+  },
+  {
+   "id": "irons",
+   "parent": "small-appliances",
+   "level": 3,
+   "name": {
+    "ka": "უთოები",
+    "en": "Irons"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მცირე საყოფაცხოვრებო ტექნიკა › უთოები",
+    "en": "Home appliances › Small appliances › Irons"
+   }
+  },
+  {
+   "id": "coffee-machines",
+   "parent": "small-appliances",
+   "level": 3,
+   "name": {
+    "ka": "ყავის აპარატები",
+    "en": "Coffee machines"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მცირე საყოფაცხოვრებო ტექნიკა › ყავის აპარატები",
+    "en": "Home appliances › Small appliances › Coffee machines"
+   }
+  },
+  {
+   "id": "blenders-mixers",
+   "parent": "small-appliances",
+   "level": 3,
+   "name": {
+    "ka": "ბლენდერები და მიქსერები",
+    "en": "Blenders and mixers"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › მცირე საყოფაცხოვრებო ტექნიკა › ბლენდერები და მიქსერები",
+    "en": "Home appliances › Small appliances › Blenders and mixers"
+   }
+  },
+  {
+   "id": "heating-cooling",
+   "parent": "appliances",
+   "level": 2,
+   "name": {
+    "ka": "გათბობა-გაგრილების ტექნიკა",
+    "en": "Heating and cooling"
+   },
+   "path": {
+    "ka": "საყოფაცხოვრებო ტექნიკა › გათბობა-გაგრილების ტექნიკა",
+    "en": "Home appliances › Heating and cooling"
+   }
+  },
+  {
+   "id": "gaming",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "გეიმინგი",
+    "en": "Gaming"
+   },
+   "path": {
+    "ka": "გეიმინგი",
+    "en": "Gaming"
+   }
+  },
+  {
+   "id": "consoles",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "სათამაშო კონსოლები",
+    "en": "Game consoles"
+   },
+   "path": {
+    "ka": "გეიმინგი › სათამაშო კონსოლები",
+    "en": "Gaming › Game consoles"
+   }
+  },
+  {
+   "id": "gaming-chairs",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "გეიმინგ სკამები",
+    "en": "Gaming chairs"
+   },
+   "path": {
+    "ka": "გეიმინგი › გეიმინგ სკამები",
+    "en": "Gaming › Gaming chairs"
+   }
+  },
+  {
+   "id": "gaming-monitors",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "მონიტორები",
+    "en": "Gaming monitors"
+   },
+   "path": {
+    "ka": "გეიმინგი › მონიტორები",
+    "en": "Gaming › Gaming monitors"
+   }
+  },
+  {
+   "id": "playstation-xbox",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "PlayStation / Xbox",
+    "en": "PlayStation / Xbox"
+   },
+   "path": {
+    "ka": "გეიმინგი › PlayStation / Xbox",
+    "en": "Gaming › PlayStation / Xbox"
+   }
+  },
+  {
+   "id": "gaming-laptops-pcs",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "გეიმინგ ლეპტოპები და PC",
+    "en": "Gaming laptops and PCs"
+   },
+   "path": {
+    "ka": "გეიმინგი › გეიმინგ ლეპტოპები და PC",
+    "en": "Gaming › Gaming laptops and PCs"
+   }
+  },
+  {
+   "id": "gaming-keyboards-mice",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "კლავიატურები და მაუსები",
+    "en": "Keyboards and mice"
+   },
+   "path": {
+    "ka": "გეიმინგი › კლავიატურები და მაუსები",
+    "en": "Gaming › Keyboards and mice"
+   }
+  },
+  {
+   "id": "gaming-headsets",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "გეიმინგ ყურსასმენები",
+    "en": "Gaming headsets"
+   },
+   "path": {
+    "ka": "გეიმინგი › გეიმინგ ყურსასმენები",
+    "en": "Gaming › Gaming headsets"
+   }
+  },
+  {
+   "id": "controllers",
+   "parent": "gaming",
+   "level": 2,
+   "name": {
+    "ka": "კონტროლერები და აქსესუარები",
+    "en": "Controllers and accessories"
+   },
+   "path": {
+    "ka": "გეიმინგი › კონტროლერები და აქსესუარები",
+    "en": "Gaming › Controllers and accessories"
+   }
+  },
+  {
+   "id": "home-interior",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "სახლი და ინტერიერი",
+    "en": "Home and interior"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი",
+    "en": "Home and interior"
+   }
+  },
+  {
+   "id": "furniture",
+   "parent": "home-interior",
+   "level": 2,
+   "name": {
+    "ka": "ავეჯი",
+    "en": "Furniture"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › ავეჯი",
+    "en": "Home and interior › Furniture"
+   }
+  },
+  {
+   "id": "chairs",
+   "parent": "furniture",
+   "level": 3,
+   "name": {
+    "ka": "სკამი",
+    "en": "Chairs"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › ავეჯი › სკამი",
+    "en": "Home and interior › Furniture › Chairs"
+   }
+  },
+  {
+   "id": "tables",
+   "parent": "furniture",
+   "level": 3,
+   "name": {
+    "ka": "მაგიდა",
+    "en": "Tables"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › ავეჯი › მაგიდა",
+    "en": "Home and interior › Furniture › Tables"
+   }
+  },
+  {
+   "id": "armchairs",
+   "parent": "furniture",
+   "level": 3,
+   "name": {
+    "ka": "სავარძელი",
+    "en": "Armchairs"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › ავეჯი › სავარძელი",
+    "en": "Home and interior › Furniture › Armchairs"
+   }
+  },
+  {
+   "id": "wardrobes",
+   "parent": "furniture",
+   "level": 3,
+   "name": {
+    "ka": "კარადა",
+    "en": "Wardrobes"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › ავეჯი › კარადა",
+    "en": "Home and interior › Furniture › Wardrobes"
+   }
+  },
+  {
+   "id": "lighting",
+   "parent": "home-interior",
+   "level": 2,
+   "name": {
+    "ka": "განათება",
+    "en": "Lighting"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › განათება",
+    "en": "Home and interior › Lighting"
+   }
+  },
+  {
+   "id": "kitchen-accessories",
+   "parent": "home-interior",
+   "level": 2,
+   "name": {
+    "ka": "სამზარეულოს აქსესუარები",
+    "en": "Kitchen accessories"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › სამზარეულოს აქსესუარები",
+    "en": "Home and interior › Kitchen accessories"
+   }
+  },
+  {
+   "id": "home-decor",
+   "parent": "home-interior",
+   "level": 2,
+   "name": {
+    "ka": "სახლის დეკორი",
+    "en": "Home decor"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › სახლის დეკორი",
+    "en": "Home and interior › Home decor"
+   }
+  },
+  {
+   "id": "organizers",
+   "parent": "home-interior",
+   "level": 2,
+   "name": {
+    "ka": "ორგანაიზერები",
+    "en": "Organizers"
+   },
+   "path": {
+    "ka": "სახლი და ინტერიერი › ორგანაიზერები",
+    "en": "Home and interior › Organizers"
+   }
+  },
+  {
+   "id": "beauty-care",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "სილამაზე და პირადი მოვლა",
+    "en": "Beauty and personal care"
+   },
+   "path": {
+    "ka": "სილამაზე და პირადი მოვლა",
+    "en": "Beauty and personal care"
+   }
+  },
+  {
+   "id": "hair-care-tech",
+   "parent": "beauty-care",
+   "level": 2,
+   "name": {
+    "ka": "თმის მოვლის ტექნიკა",
+    "en": "Hair care tools"
+   },
+   "path": {
+    "ka": "სილამაზე და პირადი მოვლა › თმის მოვლის ტექნიკა",
+    "en": "Beauty and personal care › Hair care tools"
+   }
+  },
+  {
+   "id": "shavers-trimmers",
+   "parent": "beauty-care",
+   "level": 2,
+   "name": {
+    "ka": "საპარსები და ტრიმერები",
+    "en": "Shavers and trimmers"
+   },
+   "path": {
+    "ka": "სილამაზე და პირადი მოვლა › საპარსები და ტრიმერები",
+    "en": "Beauty and personal care › Shavers and trimmers"
+   }
+  },
+  {
+   "id": "skincare",
+   "parent": "beauty-care",
+   "level": 2,
+   "name": {
+    "ka": "კანის მოვლა",
+    "en": "Skincare"
+   },
+   "path": {
+    "ka": "სილამაზე და პირადი მოვლა › კანის მოვლა",
+    "en": "Beauty and personal care › Skincare"
+   }
+  },
+  {
+   "id": "personal-hygiene",
+   "parent": "beauty-care",
+   "level": 2,
+   "name": {
+    "ka": "პირადი ჰიგიენის ნივთები",
+    "en": "Personal hygiene"
+   },
+   "path": {
+    "ka": "სილამაზე და პირადი მოვლა › პირადი ჰიგიენის ნივთები",
+    "en": "Beauty and personal care › Personal hygiene"
+   }
+  },
+  {
+   "id": "office-workspace",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "ოფისი და სამუშაო სივრცე",
+    "en": "Office and workspace"
+   },
+   "path": {
+    "ka": "ოფისი და სამუშაო სივრცე",
+    "en": "Office and workspace"
+   }
+  },
+  {
+   "id": "office-chairs",
+   "parent": "office-workspace",
+   "level": 2,
+   "name": {
+    "ka": "საოფისე სკამები",
+    "en": "Office chairs"
+   },
+   "path": {
+    "ka": "ოფისი და სამუშაო სივრცე › საოფისე სკამები",
+    "en": "Office and workspace › Office chairs"
+   }
+  },
+  {
+   "id": "desks",
+   "parent": "office-workspace",
+   "level": 2,
+   "name": {
+    "ka": "სამუშაო მაგიდები",
+    "en": "Desks"
+   },
+   "path": {
+    "ka": "ოფისი და სამუშაო სივრცე › სამუშაო მაგიდები",
+    "en": "Office and workspace › Desks"
+   }
+  },
+  {
+   "id": "office-keyboards-mice",
+   "parent": "office-workspace",
+   "level": 2,
+   "name": {
+    "ka": "კლავიატურები და მაუსები",
+    "en": "Keyboards and mice"
+   },
+   "path": {
+    "ka": "ოფისი და სამუშაო სივრცე › კლავიატურები და მაუსები",
+    "en": "Office and workspace › Keyboards and mice"
+   }
+  },
+  {
+   "id": "ups-power",
+   "parent": "office-workspace",
+   "level": 2,
+   "name": {
+    "ka": "UPS და დამაგრძელებლები",
+    "en": "UPS and power strips"
+   },
+   "path": {
+    "ka": "ოფისი და სამუშაო სივრცე › UPS და დამაგრძელებლები",
+    "en": "Office and workspace › UPS and power strips"
+   }
+  },
+  {
+   "id": "stationery",
+   "parent": "office-workspace",
+   "level": 2,
+   "name": {
+    "ka": "საკანცელარიო ნივთები",
+    "en": "Stationery"
+   },
+   "path": {
+    "ka": "ოფისი და სამუშაო სივრცე › საკანცელარიო ნივთები",
+    "en": "Office and workspace › Stationery"
+   }
+  },
+  {
+   "id": "sports-leisure",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "სპორტი და დასვენება",
+    "en": "Sports and leisure"
+   },
+   "path": {
+    "ka": "სპორტი და დასვენება",
+    "en": "Sports and leisure"
+   }
+  },
+  {
+   "id": "fitness",
+   "parent": "sports-leisure",
+   "level": 2,
+   "name": {
+    "ka": "ფიტნესის ინვენტარი",
+    "en": "Fitness equipment"
+   },
+   "path": {
+    "ka": "სპორტი და დასვენება › ფიტნესის ინვენტარი",
+    "en": "Sports and leisure › Fitness equipment"
+   }
+  },
+  {
+   "id": "bikes",
+   "parent": "sports-leisure",
+   "level": 2,
+   "name": {
+    "ka": "ველოსიპედები და აქსესუარები",
+    "en": "Bicycles and accessories"
+   },
+   "path": {
+    "ka": "სპორტი და დასვენება › ველოსიპედები და აქსესუარები",
+    "en": "Sports and leisure › Bicycles and accessories"
+   }
+  },
+  {
+   "id": "outdoor",
+   "parent": "sports-leisure",
+   "level": 2,
+   "name": {
+    "ka": "გარე აქტივობები",
+    "en": "Outdoor activities"
+   },
+   "path": {
+    "ka": "სპორტი და დასვენება › გარე აქტივობები",
+    "en": "Sports and leisure › Outdoor activities"
+   }
+  },
+  {
+   "id": "music",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "მუსიკა და ინსტრუმენტები",
+    "en": "Music and instruments"
+   },
+   "path": {
+    "ka": "მუსიკა და ინსტრუმენტები",
+    "en": "Music and instruments"
+   }
+  },
+  {
+   "id": "instruments",
+   "parent": "music",
+   "level": 2,
+   "name": {
+    "ka": "მუსიკალური ინსტრუმენტები",
+    "en": "Musical instruments"
+   },
+   "path": {
+    "ka": "მუსიკა და ინსტრუმენტები › მუსიკალური ინსტრუმენტები",
+    "en": "Music and instruments › Musical instruments"
+   }
+  },
+  {
+   "id": "music-audio-tech",
+   "parent": "music",
+   "level": 2,
+   "name": {
+    "ka": "აუდიო ტექნიკა",
+    "en": "Audio equipment"
+   },
+   "path": {
+    "ka": "მუსიკა და ინსტრუმენტები › აუდიო ტექნიკა",
+    "en": "Music and instruments › Audio equipment"
+   }
+  },
+  {
+   "id": "music-accessories",
+   "parent": "music",
+   "level": 2,
+   "name": {
+    "ka": "მუსიკალური აქსესუარები",
+    "en": "Music accessories"
+   },
+   "path": {
+    "ka": "მუსიკა და ინსტრუმენტები › მუსიკალური აქსესუარები",
+    "en": "Music and instruments › Music accessories"
+   }
+  },
+  {
+   "id": "dj-studio",
+   "parent": "music",
+   "level": 2,
+   "name": {
+    "ka": "DJ & Studio",
+    "en": "DJ and studio"
+   },
+   "path": {
+    "ka": "მუსიკა და ინსტრუმენტები › DJ & Studio",
+    "en": "Music and instruments › DJ and studio"
+   }
+  },
+  {
+   "id": "vinyl",
+   "parent": "music",
+   "level": 2,
+   "name": {
+    "ka": "ვინილი და ფირსაკრავები",
+    "en": "Vinyl and turntables"
+   },
+   "path": {
+    "ka": "მუსიკა და ინსტრუმენტები › ვინილი და ფირსაკრავები",
+    "en": "Music and instruments › Vinyl and turntables"
+   }
+  },
+  {
+   "id": "kids",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "ყველაფერი ბავშვისთვის",
+    "en": "Everything for kids"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის",
+    "en": "Everything for kids"
+   }
+  },
+  {
+   "id": "toys",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "სათამაშოები",
+    "en": "Toys"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › სათამაშოები",
+    "en": "Everything for kids › Toys"
+   }
+  },
+  {
+   "id": "kids-room",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "ბავშვის ოთახი",
+    "en": "Kids' room"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › ბავშვის ოთახი",
+    "en": "Everything for kids › Kids' room"
+   }
+  },
+  {
+   "id": "kids-clothing",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "ბავშვის ტანსაცმელი",
+    "en": "Kids' clothing"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › ბავშვის ტანსაცმელი",
+    "en": "Everything for kids › Kids' clothing"
+   }
+  },
+  {
+   "id": "kids-hygiene",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "ბავშვის ჰიგიენა და აქსესუარები",
+    "en": "Baby hygiene and accessories"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › ბავშვის ჰიგიენა და აქსესუარები",
+    "en": "Everything for kids › Baby hygiene and accessories"
+   }
+  },
+  {
+   "id": "kids-electronics",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "ბავშვის ელ. ტექნიკა",
+    "en": "Kids' electronics"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › ბავშვის ელ. ტექნიკა",
+    "en": "Everything for kids › Kids' electronics"
+   }
+  },
+  {
+   "id": "school-creativity",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "სკოლა და შემოქმედება",
+    "en": "School and creativity"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › სკოლა და შემოქმედება",
+    "en": "Everything for kids › School and creativity"
+   }
+  },
+  {
+   "id": "car-seats",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "ქარსითი (ავტომობილის სავარძელი)",
+    "en": "Car seats"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › ქარსითი (ავტომობილის სავარძელი)",
+    "en": "Everything for kids › Car seats"
+   }
+  },
+  {
+   "id": "strollers",
+   "parent": "kids",
+   "level": 2,
+   "name": {
+    "ka": "საბავშვო ეტლი",
+    "en": "Strollers"
+   },
+   "path": {
+    "ka": "ყველაფერი ბავშვისთვის › საბავშვო ეტლი",
+    "en": "Everything for kids › Strollers"
+   }
+  },
+  {
+   "id": "kids-gifts",
+   "parent": null,
+   "level": 1,
+   "name": {
+    "ka": "საჩუქრები ბავშვებისთვის",
+    "en": "Gifts for kids"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის",
+    "en": "Gifts for kids"
+   }
+  },
+  {
+   "id": "gifts-0-2",
+   "parent": "kids-gifts",
+   "level": 2,
+   "name": {
+    "ka": "0–2 წლის",
+    "en": "Ages 0–2"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის › 0–2 წლის",
+    "en": "Gifts for kids › Ages 0–2"
+   }
+  },
+  {
+   "id": "gifts-3-5",
+   "parent": "kids-gifts",
+   "level": 2,
+   "name": {
+    "ka": "3–5 წლის",
+    "en": "Ages 3–5"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის › 3–5 წლის",
+    "en": "Gifts for kids › Ages 3–5"
+   }
+  },
+  {
+   "id": "gifts-6-9",
+   "parent": "kids-gifts",
+   "level": 2,
+   "name": {
+    "ka": "6–9 წლის",
+    "en": "Ages 6–9"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის › 6–9 წლის",
+    "en": "Gifts for kids › Ages 6–9"
+   }
+  },
+  {
+   "id": "gifts-10-plus",
+   "parent": "kids-gifts",
+   "level": 2,
+   "name": {
+    "ka": "10+ წლის",
+    "en": "Ages 10+"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის › 10+ წლის",
+    "en": "Gifts for kids › Ages 10+"
+   }
+  },
+  {
+   "id": "gifts-girls",
+   "parent": "kids-gifts",
+   "level": 2,
+   "name": {
+    "ka": "გოგოსთვის",
+    "en": "For girls"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის › გოგოსთვის",
+    "en": "Gifts for kids › For girls"
+   }
+  },
+  {
+   "id": "gifts-boys",
+   "parent": "kids-gifts",
+   "level": 2,
+   "name": {
+    "ka": "ბიჭისთვის",
+    "en": "For boys"
+   },
+   "path": {
+    "ka": "საჩუქრები ბავშვებისთვის › ბიჭისთვის",
+    "en": "Gifts for kids › For boys"
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "summary": {
+  "file": "sample-products.xlsx",
+  "rows": 22,
+  "imported": 18,
+  "skipped": 4,
+  "errors": 5,
+  "warnings": 9
+ },
+ "issues": [
+  {
+   "row": 18,
+   "sku": "PH-HUE-E27-3",
+   "level": "warning",
+   "field": "product_category",
+   "message": "ძველი Spilo კატეგორია გადატანილია: სახლი და ინტერიერი › განათება"
+  },
+  {
+   "row": 18,
+   "sku": "PH-HUE-E27-3",
+   "level": "warning",
+   "field": "brand",
+   "message": "ბრენდი აღებულია კატეგორიიდან: Philips"
+  },
+  {
+   "row": 19,
+   "sku": "SM-BUDS3PRO",
+   "level": "warning",
+   "field": "product_category",
+   "message": "ძველი Spilo კატეგორია გადატანილია: ტელეფონები და გაჯეტები › ყურსასმენები"
+  },
+  {
+   "row": 19,
+   "sku": "SM-BUDS3PRO",
+   "level": "warning",
+   "field": "brand",
+   "message": "ბრენდი აღებულია კატეგორიიდან: Samsung"
+  },
+  {
+   "row": 20,
+   "sku": "XI-SCOOT4PRO",
+   "level": "warning",
+   "field": "product_category",
+   "message": "ძველი Spilo კატეგორია გადატანილია: სპორტი და დასვენება › ველოსიპედები და აქსესუარები (მიახლოებით: No e-mobility category; filed under Sports › Bicycles and accessories)"
+  },
+  {
+   "row": 20,
+   "sku": "XI-SCOOT4PRO",
+   "level": "warning",
+   "field": "purchase_price",
+   "message": "იყიდება თვითღირებულებაზე იაფად (1199 < 1300) / Selling below cost"
+  },
+  {
+   "row": 20,
+   "sku": "XI-SCOOT4PRO",
+   "level": "warning",
+   "field": "brand",
+   "message": "ბრენდი აღებულია კატეგორიიდან: Xiaomi"
+  },
+  {
+   "row": 21,
+   "sku": "DJ-MINI4PRO",
+   "level": "error",
+   "field": "product_category",
+   "message": "ძველი კატეგორია „ფოტო & ვიდეო › დრონები & კამერები › DJI Neo, Mini 4 Pro & Air 3“ ახალ ხეში არ არსებობს / The new tree has no photo / video category"
+  },
+  {
+   "row": 22,
+   "sku": "AP-AWS9-41",
+   "level": "error",
+   "field": "discount_price",
+   "message": "ფასდაკლებული ფასი (1299) უნდა იყოს გასაყიდზე (1199) ნაკლები / Discount must be below retail"
+  },
+  {
+   "row": 22,
+   "sku": "AP-AWS9-41",
+   "level": "error",
+   "field": "warranty_months",
+   "message": "გარანტია უნდა იყოს 0, 3, 6, 12, 24, 36 თვე: „18“"
+  },
+  {
+   "row": 22,
+   "sku": "AP-AWS9-41",
+   "level": "warning",
+   "field": "barcode",
+   "message": "ბარკოდი არ გადის EAN/UPC შემოწმებას: „12345678“"
+  },
+  {
+   "row": 23,
+   "sku": "XG-HALO-PLUS",
+   "level": "error",
+   "field": "product_image",
+   "message": "მთავარი ფოტო ცარიელია / Main photo is required"
+  },
+  {
+   "row": 24,
+   "sku": "SM-S921-128",
+   "level": "error",
+   "field": "shop_sku",
+   "message": "SKU „SM-S921-128“ მეორდება (იხ. მწკრივი 3) / Duplicate SKU, first used on row 3"
+  },
+  {
+   "row": 24,
+   "sku": "SM-S921-128",
+   "level": "warning",
+   "field": "product_description",
+   "message": "აღწერა ცარიელია / No description"
+  }
+ ]
+}

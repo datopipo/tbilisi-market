@@ -1,0 +1,1820 @@
+{
+ "generatedAt": "2026-11-28T09:21:06.740Z",
+ "source": "sample-products.xlsx",
+ "count": 18,
+ "products": [
+  {
+   "id": "sku-sm-s921-128",
+   "slug": "samsung-galaxy-s24-128-gb-sm-s921-128",
+   "sku": "SM-S921-128",
+   "barcode": "8806095299853",
+   "name": {
+    "ka": "Samsung Galaxy S24, 128 GB",
+    "en": "Samsung Galaxy S24, 128 GB"
+   },
+   "brand": "Samsung",
+   "category": "smartphones",
+   "description": {
+    "ka": "6.2 ინჩიანი Dynamic AMOLED ეკრანი, Galaxy AI და 50 მპ კამერა.",
+    "en": "6.2 ინჩიანი Dynamic AMOLED ეკრანი, Galaxy AI და 50 მპ კამერა."
+   },
+   "price": 2199,
+   "oldPrice": 2499,
+   "stock": 15,
+   "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "შავი",
+      "en": "შავი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "Galaxy S24",
+      "en": "Galaxy S24"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "SM-S921B",
+      "en": "SM-S921B"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "147 × 70.6 × 7.6 მმ",
+      "en": "147 × 70.6 × 7.6 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "ტელეფონი, USB-C კაბელი",
+      "en": "ტელეფონი, USB-C კაბელი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "167 გ",
+      "en": "167 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ვიეტნამი",
+      "en": "ვიეტნამი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-xi-rn13p-256",
+   "slug": "xiaomi-redmi-note-13-pro-256-gb-xi-rn13p-256",
+   "sku": "XI-RN13P-256",
+   "barcode": "6941087134216",
+   "name": {
+    "ka": "Xiaomi Redmi Note 13 Pro, 256 GB",
+    "en": "Xiaomi Redmi Note 13 Pro, 256 GB"
+   },
+   "brand": "Xiaomi",
+   "category": "smartphones",
+   "description": {
+    "ka": "200 მპ კამერა, 120 ჰც AMOLED ეკრანი და 67 ვტ სწრაფი დატენვა.",
+    "en": "200 მპ კამერა, 120 ჰც AMOLED ეკრანი და 67 ვტ სწრაფი დატენვა."
+   },
+   "price": 999,
+   "stock": 30,
+   "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "ლურჯი",
+      "en": "ლურჯი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "Redmi Note 13 Pro",
+      "en": "Redmi Note 13 Pro"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "23117RA68G",
+      "en": "23117RA68G"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "161 × 74 × 8 მმ",
+      "en": "161 × 74 × 8 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "ტელეფონი, დამტენი, ქეისი",
+      "en": "ტელეფონი, დამტენი, ქეისი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "187 გ",
+      "en": "187 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ap-ipad10-64",
+   "slug": "apple-ipad-10-9-64-gb-wi-fi-ap-ipad10-64",
+   "sku": "AP-IPAD10-64",
+   "barcode": "0194253205135",
+   "name": {
+    "ka": "Apple iPad 10.9\", 64 GB, Wi-Fi",
+    "en": "Apple iPad 10.9\", 64 GB, Wi-Fi"
+   },
+   "brand": "Apple",
+   "category": "tablets",
+   "description": {
+    "ka": "Liquid Retina ეკრანი, A14 Bionic ჩიპი და USB-C.",
+    "en": "Liquid Retina ეკრანი, A14 Bionic ჩიპი და USB-C."
+   },
+   "price": 1299,
+   "stock": 9,
+   "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "ვერცხლისფერი",
+      "en": "ვერცხლისფერი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "iPad (10th gen)",
+      "en": "iPad (10th gen)"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "MPQ03",
+      "en": "MPQ03"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "248.6 × 179.5 × 7 მმ",
+      "en": "248.6 × 179.5 × 7 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "პლანშეტი, USB-C კაბელი",
+      "en": "პლანშეტი, USB-C კაბელი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "477 გ",
+      "en": "477 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ap-app2-usbc",
+   "slug": "apple-airpods-pro-2-usb-c-ap-app2-usbc",
+   "sku": "AP-APP2-USBC",
+   "barcode": "0194253456773",
+   "name": {
+    "ka": "Apple AirPods Pro 2 (USB-C)",
+    "en": "Apple AirPods Pro 2 (USB-C)"
+   },
+   "brand": "Apple",
+   "category": "headphones",
+   "description": {
+    "ka": "ხმაურის აქტიური ჩახშობა, ადაპტური აუდიო და MagSafe ქეისი.",
+    "en": "ხმაურის აქტიური ჩახშობა, ადაპტური აუდიო და MagSafe ქეისი."
+   },
+   "price": 679,
+   "oldPrice": 749,
+   "stock": 22,
+   "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "თეთრი",
+      "en": "თეთრი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "AirPods Pro 2",
+      "en": "AirPods Pro 2"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "MTJV3",
+      "en": "MTJV3"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "ყურსასმენები, ქეისი, საცობები (4 ზომა)",
+      "en": "ყურსასმენები, ქეისი, საცობები (4 ზომა)"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "50.8 გ",
+      "en": "50.8 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ვიეტნამი",
+      "en": "ვიეტნამი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-an-pc20k",
+   "slug": "anker-powercore-20000-mah-power-bank-an-pc20k",
+   "sku": "AN-PC20K",
+   "barcode": "0848354219200",
+   "name": {
+    "ka": "Anker PowerCore 20000 mAh პაუერბანკი",
+    "en": "Anker PowerCore 20000 mAh power bank"
+   },
+   "brand": "Anker",
+   "category": "chargers-cables",
+   "description": {
+    "ka": "2 USB-A და 1 USB-C პორტი, ტელეფონის 4-5 სრული დატენვა.",
+    "en": "2 USB-A და 1 USB-C პორტი, ტელეფონის 4-5 სრული დატენვა."
+   },
+   "price": 129,
+   "stock": 40,
+   "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "შავი",
+      "en": "შავი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "PowerCore 20K",
+      "en": "PowerCore 20K"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "A1363",
+      "en": "A1363"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "158 × 74 × 19 მმ",
+      "en": "158 × 74 × 19 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "პაუერბანკი, კაბელი",
+      "en": "პაუერბანკი, კაბელი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "356 გ",
+      "en": "356 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-lg-oled55c3",
+   "slug": "lg-oled55c3-55-4k-smart-tv-lg-oled55c3",
+   "sku": "LG-OLED55C3",
+   "barcode": "8806087765328",
+   "name": {
+    "ka": "LG OLED55C3 55\" 4K Smart TV",
+    "en": "LG OLED55C3 55\" 4K Smart TV"
+   },
+   "brand": "LG",
+   "category": "tvs",
+   "description": {
+    "ka": "OLED ეკრანი, α9 Gen6 პროცესორი, webOS და 120 ჰც გეიმინგისთვის.",
+    "en": "OLED ეკრანი, α9 Gen6 პროცესორი, webOS და 120 ჰც გეიმინგისთვის."
+   },
+   "price": 3899,
+   "oldPrice": 4299,
+   "stock": 4,
+   "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "შავი",
+      "en": "შავი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "OLED evo C3",
+      "en": "OLED evo C3"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "OLED55C34LA",
+      "en": "OLED55C34LA"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "1222 × 703 × 46 მმ",
+      "en": "1222 × 703 × 46 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "ტელევიზორი, პულტი, სადგამი",
+      "en": "ტელევიზორი, პულტი, სადგამი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "18.9 კგ",
+      "en": "18.9 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "პოლონეთი",
+      "en": "პოლონეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-sm-hwq600c",
+   "slug": "samsung-hw-q600c-3-1-2-soundbar-sm-hwq600c",
+   "sku": "SM-HWQ600C",
+   "barcode": "8806095934204",
+   "name": {
+    "ka": "Samsung HW-Q600C საუნდბარი 3.1.2",
+    "en": "Samsung HW-Q600C 3.1.2 soundbar"
+   },
+   "brand": "Samsung",
+   "category": "soundbars",
+   "description": {
+    "ka": "Dolby Atmos, უსადენო საბვუფერი და Q-Symphony.",
+    "en": "Dolby Atmos, უსადენო საბვუფერი და Q-Symphony."
+   },
+   "price": 899,
+   "stock": 6,
+   "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "შავი",
+      "en": "შავი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "HW-Q600C",
+      "en": "HW-Q600C"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "HW-Q600C",
+      "en": "HW-Q600C"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "980 × 60 × 104 მმ",
+      "en": "980 × 60 × 104 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "საუნდბარი, საბვუფერი, პულტი",
+      "en": "საუნდბარი, საბვუფერი, პულტი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "3.2 კგ",
+      "en": "3.2 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "მექსიკა",
+      "en": "მექსიკა"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-dy-v15-det",
+   "slug": "dyson-v15-detect-cordless-vacuum-dy-v15-det",
+   "sku": "DY-V15-DET",
+   "barcode": "5044102118398",
+   "name": {
+    "ka": "Dyson V15 Detect უსადენო მტვერსასრუტი",
+    "en": "Dyson V15 Detect cordless vacuum"
+   },
+   "brand": "Dyson",
+   "category": "vacuums",
+   "description": {
+    "ka": "ლაზერული მტვრის აღმოჩენა, 60 წუთი მუშაობა და LCD ეკრანი.",
+    "en": "ლაზერული მტვრის აღმოჩენა, 60 წუთი მუშაობა და LCD ეკრანი."
+   },
+   "price": 2199,
+   "oldPrice": 2399,
+   "stock": 5,
+   "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "ყვითელი",
+      "en": "ყვითელი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "V15 Detect",
+      "en": "V15 Detect"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "SV22",
+      "en": "SV22"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "1263 × 250 × 261 მმ",
+      "en": "1263 × 250 × 261 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "მტვერსასრუტი, 4 საქშენი, დამტენი",
+      "en": "მტვერსასრუტი, 4 საქშენი, დამტენი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "3.1 კგ",
+      "en": "3.1 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "მალაიზია",
+      "en": "მალაიზია"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ph-dst7030",
+   "slug": "philips-7000-series-steam-iron-ph-dst7030",
+   "sku": "PH-DST7030",
+   "barcode": "8710103942016",
+   "name": {
+    "ka": "Philips 7000 Series ორთქლის უთო",
+    "en": "Philips 7000 Series steam iron"
+   },
+   "brand": "Philips",
+   "category": "irons",
+   "description": {
+    "ka": "2800 ვტ, 55 გ/წთ ორთქლი და SteamGlide Elite ძირი.",
+    "en": "2800 ვტ, 55 გ/წთ ორთქლი და SteamGlide Elite ძირი."
+   },
+   "price": 249,
+   "stock": 18,
+   "image": "https://images.unsplash.com/photo-1489274495757-95c7c837b101?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1489274495757-95c7c837b101?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "იისფერი",
+      "en": "იისფერი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "7000 Series",
+      "en": "7000 Series"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "DST7030/20",
+      "en": "DST7030/20"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "უთო",
+      "en": "უთო"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "1.5 კგ",
+      "en": "1.5 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ინდონეზია",
+      "en": "ინდონეზია"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-bo-sms4hti45",
+   "slug": "bosch-serie-4-dishwasher-bo-sms4hti45",
+   "sku": "BO-SMS4HTI45",
+   "barcode": "4242002693514",
+   "name": {
+    "ka": "Bosch Serie 4 ჭურჭლის სარეცხი მანქანა",
+    "en": "Bosch Serie 4 dishwasher"
+   },
+   "brand": "Bosch",
+   "category": "dishwashers",
+   "description": {
+    "ka": "13 კომპლექტი, A++ ენერგოკლასი და Home Connect.",
+    "en": "13 კომპლექტი, A++ ენერგოკლასი და Home Connect."
+   },
+   "price": 1999,
+   "stock": 3,
+   "image": "https://images.unsplash.com/photo-1581622558663-b2e33377dfb2?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1581622558663-b2e33377dfb2?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "ვერცხლისფერი",
+      "en": "ვერცხლისფერი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "Serie 4",
+      "en": "Serie 4"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "SMS4HTI45E",
+      "en": "SMS4HTI45E"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "845 × 600 × 600 მმ",
+      "en": "845 × 600 × 600 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "მანქანა, შლანგები",
+      "en": "მანქანა, შლანგები"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "46 კგ",
+      "en": "46 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "გერმანია",
+      "en": "გერმანია"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-so-ps5-slim",
+   "slug": "sony-playstation-5-slim-1-tb-so-ps5-slim",
+   "sku": "SO-PS5-SLIM",
+   "barcode": "0711719542537",
+   "name": {
+    "ka": "Sony PlayStation 5 Slim, 1 TB",
+    "en": "Sony PlayStation 5 Slim, 1 TB"
+   },
+   "brand": "Sony",
+   "category": "playstation-xbox",
+   "description": {
+    "ka": "1 TB SSD, Blu-ray დისკის წამკითხველი და DualSense კონტროლერი.",
+    "en": "1 TB SSD, Blu-ray დისკის წამკითხველი და DualSense კონტროლერი."
+   },
+   "price": 1799,
+   "stock": 7,
+   "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "თეთრი",
+      "en": "თეთრი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "PS5 Slim",
+      "en": "PS5 Slim"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "CFI-2016",
+      "en": "CFI-2016"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "358 × 96 × 216 მმ",
+      "en": "358 × 96 × 216 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "კონსოლი, DualSense, HDMI, კაბელები",
+      "en": "კონსოლი, DualSense, HDMI, კაბელები"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "3.2 კგ",
+      "en": "3.2 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-lo-g502x",
+   "slug": "logitech-g502-x-gaming-mouse-lo-g502x",
+   "sku": "LO-G502X",
+   "barcode": "5099920412104",
+   "name": {
+    "ka": "Logitech G502 X გეიმინგ მაუსი",
+    "en": "Logitech G502 X gaming mouse"
+   },
+   "brand": "Logitech",
+   "category": "gaming-keyboards-mice",
+   "description": {
+    "ka": "LIGHTFORCE ჰიბრიდული ღილაკები, 25K სენსორი და 13 პროგრამირებადი ღილაკი.",
+    "en": "LIGHTFORCE ჰიბრიდული ღილაკები, 25K სენსორი და 13 პროგრამირებადი ღილაკი."
+   },
+   "price": 169,
+   "oldPrice": 189,
+   "stock": 25,
+   "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "შავი",
+      "en": "შავი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "G502 X",
+      "en": "G502 X"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "910-006138",
+      "en": "910-006138"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "131 × 41 × 79 მმ",
+      "en": "131 × 41 × 79 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "მაუსი",
+      "en": "მაუსი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "89 გ",
+      "en": "89 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ge-vase-terra",
+   "slug": "handmade-ceramic-vase-terracotta-ge-vase-terra",
+   "sku": "GE-VASE-TERRA",
+   "name": {
+    "ka": "ხელნაკეთი კერამიკული ლარნაკი, თერაკოტა",
+    "en": "Handmade ceramic vase, terracotta"
+   },
+   "brand": "Tiflis Ceramics",
+   "category": "home-decor",
+   "description": {
+    "ka": "თბილისის სახელოსნოში ჩამოსხმული და გამოწვული, 28 სმ.",
+    "en": "თბილისის სახელოსნოში ჩამოსხმული და გამოწვული, 28 სმ."
+   },
+   "price": 120,
+   "stock": 12,
+   "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 0,
+   "madeInGeorgia": true,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "თერაკოტა",
+      "en": "თერაკოტა"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "Ø 14 × 28 სმ",
+      "en": "Ø 14 × 28 სმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "ლარნაკი",
+      "en": "ლარნაკი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "1.1 კგ",
+      "en": "1.1 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "საქართველო",
+      "en": "საქართველო"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "გარანტიის გარეშე",
+      "en": "No warranty"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ge-board-wal",
+   "slug": "walnut-cutting-board-ge-board-wal",
+   "sku": "GE-BOARD-WAL",
+   "name": {
+    "ka": "კაკლის ხის საჭრელი დაფა",
+    "en": "Walnut cutting board"
+   },
+   "brand": "Kakheti Wood",
+   "category": "kitchen-accessories",
+   "description": {
+    "ka": "მთლიანი კაკლის ხე, ზეთით დამუშავებული. დამზადებულია კახეთში.",
+    "en": "მთლიანი კაკლის ხე, ზეთით დამუშავებული. დამზადებულია კახეთში."
+   },
+   "price": 65,
+   "stock": 20,
+   "image": "https://images.unsplash.com/photo-1594226801341-41427b4e5c22?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1594226801341-41427b4e5c22?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 0,
+   "madeInGeorgia": true,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "ნატურალური",
+      "en": "ნატურალური"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "40 × 25 × 2.5 სმ",
+      "en": "40 × 25 × 2.5 სმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "დაფა",
+      "en": "დაფა"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "1.4 კგ",
+      "en": "1.4 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "საქართველო",
+      "en": "საქართველო"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "გარანტიის გარეშე",
+      "en": "No warranty"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ge-blocks-48",
+   "slug": "wooden-blocks-with-the-georgian-alphabet-48-pcs-ge-blocks-48",
+   "sku": "GE-BLOCKS-48",
+   "name": {
+    "ka": "ხის კუბიკები ქართული ანბანით, 48 ც",
+    "en": "Wooden blocks with the Georgian alphabet, 48 pcs"
+   },
+   "brand": "Anbani Toys",
+   "category": "toys",
+   "description": {
+    "ka": "ბუნებრივი წიფელი, არატოქსიკური საღებავი. 2+ ასაკისთვის.",
+    "en": "ბუნებრივი წიფელი, არატოქსიკური საღებავი. 2+ ასაკისთვის."
+   },
+   "price": 69,
+   "oldPrice": 79,
+   "stock": 16,
+   "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 0,
+   "madeInGeorgia": true,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "მრავალფერადი",
+      "en": "მრავალფერადი"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "4 × 4 სმ თითო",
+      "en": "4 × 4 სმ თითო"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "48 კუბიკი, ტომარა",
+      "en": "48 კუბიკი, ტომარა"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "1.2 კგ",
+      "en": "1.2 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "საქართველო",
+      "en": "საქართველო"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "გარანტიის გარეშე",
+      "en": "No warranty"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-ph-hue-e27-3",
+   "slug": "philips-hue-white-color-e27-starter-kit-ph-hue-e27-3",
+   "sku": "PH-HUE-E27-3",
+   "barcode": "8719514291348",
+   "name": {
+    "ka": "Philips Hue White & Color E27, სასტარტო ნაკრები",
+    "en": "Philips Hue White & Color E27 starter kit"
+   },
+   "brand": "Philips",
+   "category": "lighting",
+   "description": {
+    "ka": "3 ჭკვიანი ნათურა და Bridge, 16 მილიონი ფერი.",
+    "en": "3 ჭკვიანი ნათურა და Bridge, 16 მილიონი ფერი."
+   },
+   "price": 449,
+   "stock": 8,
+   "image": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 24,
+   "specs": [
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "Hue Starter Kit",
+      "en": "Hue Starter Kit"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "929002468804",
+      "en": "929002468804"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "3 ნათურა, Hue Bridge",
+      "en": "3 ნათურა, Hue Bridge"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "24 თვე",
+      "en": "24 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-sm-buds3pro",
+   "slug": "samsung-galaxy-buds3-pro-sm-buds3pro",
+   "sku": "SM-BUDS3PRO",
+   "barcode": "8806096123454",
+   "name": {
+    "ka": "Samsung Galaxy Buds3 Pro",
+    "en": "Samsung Galaxy Buds3 Pro"
+   },
+   "brand": "Samsung",
+   "category": "headphones",
+   "description": {
+    "ka": "ხმაურის ინტელექტუალური ჩახშობა და 24-ბიტიანი Hi-Fi ხმა.",
+    "en": "ხმაურის ინტელექტუალური ჩახშობა და 24-ბიტიანი Hi-Fi ხმა."
+   },
+   "price": 529,
+   "oldPrice": 599,
+   "stock": 14,
+   "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "ვერცხლისფერი",
+      "en": "ვერცხლისფერი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "Galaxy Buds3 Pro",
+      "en": "Galaxy Buds3 Pro"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "SM-R630",
+      "en": "SM-R630"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "ყურსასმენები, ქეისი, საცობები",
+      "en": "ყურსასმენები, ქეისი, საცობები"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "5.4 გ",
+      "en": "5.4 გ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ვიეტნამი",
+      "en": "ვიეტნამი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  },
+  {
+   "id": "sku-xi-scoot4pro",
+   "slug": "xiaomi-electric-scooter-4-pro-xi-scoot4pro",
+   "sku": "XI-SCOOT4PRO",
+   "barcode": "6941087165104",
+   "name": {
+    "ka": "Xiaomi Electric Scooter 4 Pro",
+    "en": "Xiaomi Electric Scooter 4 Pro"
+   },
+   "brand": "Xiaomi",
+   "category": "bikes",
+   "description": {
+    "ka": "55 კმ სვლა ერთ დატენვაზე, 25 კმ/სთ და 10\" საბურავები.",
+    "en": "55 კმ სვლა ერთ დატენვაზე, 25 კმ/სთ და 10\" საბურავები."
+   },
+   "price": 1199,
+   "stock": 4,
+   "image": "https://images.unsplash.com/photo-1604868189265-219ba7bf7ea3?auto=format&fit=crop&w=800&q=80",
+   "images": [
+    "https://images.unsplash.com/photo-1604868189265-219ba7bf7ea3?auto=format&fit=crop&w=800&q=80"
+   ],
+   "warrantyMonths": 12,
+   "specs": [
+    {
+     "label": {
+      "ka": "ფერი",
+      "en": "Colour"
+     },
+     "value": {
+      "ka": "შავი",
+      "en": "შავი"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელი",
+      "en": "Model"
+     },
+     "value": {
+      "ka": "Scooter 4 Pro",
+      "en": "Scooter 4 Pro"
+     }
+    },
+    {
+     "label": {
+      "ka": "მოდელის ნომერი",
+      "en": "Model number"
+     },
+     "value": {
+      "ka": "DDHBC14NEB",
+      "en": "DDHBC14NEB"
+     }
+    },
+    {
+     "label": {
+      "ka": "ზომა",
+      "en": "Dimensions"
+     },
+     "value": {
+      "ka": "1150 × 478 × 1240 მმ",
+      "en": "1150 × 478 × 1240 მმ"
+     }
+    },
+    {
+     "label": {
+      "ka": "კომპლექტაცია",
+      "en": "In the box"
+     },
+     "value": {
+      "ka": "სკუტერი, დამტენი",
+      "en": "სკუტერი, დამტენი"
+     }
+    },
+    {
+     "label": {
+      "ka": "წონა",
+      "en": "Weight"
+     },
+     "value": {
+      "ka": "17 კგ",
+      "en": "17 კგ"
+     }
+    },
+    {
+     "label": {
+      "ka": "მწარმოებელი ქვეყანა",
+      "en": "Country of manufacture"
+     },
+     "value": {
+      "ka": "ჩინეთი",
+      "en": "ჩინეთი"
+     }
+    },
+    {
+     "label": {
+      "ka": "გარანტია",
+      "en": "Warranty"
+     },
+     "value": {
+      "ka": "12 თვე",
+      "en": "12 months"
+     }
+    }
+   ],
+   "dispatch": "today",
+   "source": "import"
+  }
+ ]
+}
