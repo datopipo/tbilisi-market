@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { useStore } from "@/components/providers/StoreProvider";
-import { Wordmark } from "@/components/ui/Wordmark";
+import { ProductImage } from "@/components/product/ProductImage";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Overlay } from "@/components/ui/Overlay";
-import { BoltIcon, CartIcon, ChevronRight, CloseIcon, HeartIcon, LogoMark, MenuIcon, PhoneIcon, UserIcon } from "@/components/ui/icons";
+import { BoltIcon, CartIcon, ChevronRight, CloseIcon, HeartIcon, MenuIcon, PhoneIcon, UserIcon } from "@/components/ui/icons";
 import { CATEGORIES } from "@/lib/categories";
 import { DistrictSelector } from "./DistrictSelector";
 import { LanguageToggle } from "./LanguageToggle";
@@ -16,10 +18,9 @@ export const SUPPORT_PHONE = "+995 32 2 47 00 00"; // demo number
 function Logo() {
   const { t } = useStore();
   return (
-    <Link href="/" className="flex min-h-11 min-w-11 shrink-0 items-center gap-0" aria-label={`${t.brand} — ${t.home}`}>
-      <LogoMark size={44} />
-      <Wordmark height={29} className="hidden min-[420px]:block xl:hidden" />
-      <Wordmark height={37} className="hidden xl:block" />
+    <Link href="/" className="flex min-h-11 min-w-11 shrink-0 items-center rounded-xl px-1" aria-label={`${t.brand} — ${t.home}`}>
+      <span className="sm:hidden"><BrandLogo height={30} /></span>
+      <span className="hidden sm:inline-flex"><BrandLogo height={38} /></span>
     </Link>
   );
 }
@@ -44,36 +45,19 @@ export function Header() {
         {t.skipToContent}
       </a>
 
-      {/* Top bar */}
-      <div className="bg-ink text-[12px] text-white/85">
-        <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-          <p className="flex min-w-0 items-center gap-2 truncate">
-            <span className="rounded bg-ochre px-1.5 py-px text-[11px] font-bold text-ink">Demo</span>
-            <span className="truncate">{t.demoBanner}</span>
-          </p>
-          <div className="hidden shrink-0 items-center gap-5 whitespace-nowrap lg:flex">
-            <span className="flex items-center gap-1.5"><BoltIcon size={14} className="text-star" />{t.topbarDelivery}</span>
-            <a href={`tel:${SUPPORT_PHONE.replace(/\s/g, "")}`} className="flex items-center gap-1.5 hover:text-white">
-              <PhoneIcon size={14} /> {SUPPORT_PHONE}
-            </a>
-            <Link href="/sell" className="hover:text-white">{t.topbarSell}</Link>
-          </div>
-        </div>
-      </div>
-
-      <header className="sticky top-0 z-30 border-b border-line bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/85">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:gap-5">
+      <header className="sticky top-0 z-30 border-b border-line bg-paper/95 shadow-card backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center gap-1 px-3 py-2 sm:gap-3 sm:px-6 lg:gap-5 lg:py-4">
           <button
             type="button"
-            className="-ml-1.5 grid h-11 w-11 place-items-center rounded-xl hover:bg-paper-2 lg:hidden"
+            className="-ml-1.5 grid h-11 w-11 place-items-center rounded-xl hover:bg-paper-2"
             onClick={() => setMenuOpen(true)}
-            aria-label={t.menu}
+            aria-label={t.allCategories}
             aria-expanded={menuOpen}
           >
             <MenuIcon />
           </button>
           <Logo />
-          <DistrictSelector className="hidden lg:block" />
+          <DistrictSelector className="hidden shrink-0 lg:block" />
           <SearchBar className="hidden min-w-0 flex-1 md:block" />
           <div className="ml-auto flex shrink-0 items-center gap-1 sm:gap-2 md:ml-0">
             <LanguageToggle className="hidden shrink-0 sm:inline-flex" />
@@ -81,7 +65,7 @@ export function Header() {
               <UserIcon />
               <span>{t.account}</span>
             </Link>
-            <Link href="/account" className="grid h-11 w-11 place-items-center rounded-xl hover:bg-paper-2 xl:hidden" aria-label={t.account}>
+            <Link href="/account" className="grid h-11 w-11 place-items-center rounded-xl hover:bg-paper-2 max-[379px]:hidden xl:hidden" aria-label={t.account}>
               <UserIcon />
             </Link>
             <Link href="/account/wishlist" className="relative grid h-11 w-11 place-items-center rounded-xl hover:bg-paper-2" aria-label={t.wishlist}>
@@ -91,7 +75,7 @@ export function Header() {
             <button
               type="button"
               onClick={() => setCartOpen(true)}
-              className="relative flex h-11 shrink-0 items-center gap-2 rounded-full bg-ink px-3.5 text-white hover:bg-azul lg:px-5"
+              className="relative flex h-11 shrink-0 items-center gap-2 rounded-full bg-plum px-3.5 text-white hover:bg-plum-700 lg:px-5"
               aria-label={`${t.cart}${hydrated && cartCount ? `, ${cartCount} ${t.items}` : ""}`}
             >
               <CartIcon />
@@ -101,46 +85,43 @@ export function Header() {
           </div>
         </div>
 
-        {/* Mobile search + district */}
-        <div className="px-4 pb-1 md:hidden">
+        <div className="px-4 pb-2 md:hidden">
           <SearchBar />
-          <DistrictSelector variant="bar" className="mt-1" />
         </div>
-        <div className="mx-auto hidden max-w-7xl items-center px-4 pb-2 md:flex lg:hidden sm:px-6">
-          <DistrictSelector />
-        </div>
-
-        <CategoryNav />
       </header>
+      {/* Category tabs scroll away with the page; only the logo and search stay pinned */}
+      <div className="border-b border-line bg-paper">
+        <CategoryNav />
+      </div>
 
-      <Overlay open={menuOpen} onClose={() => setMenuOpen(false)} labelledBy="mobile-menu-title" variant="drawer-left">
-        <div className="flex items-center justify-between border-b border-line px-4 py-3">
-          <h2 id="mobile-menu-title" className="font-display text-lg font-semibold">{t.menu}</h2>
-          <button type="button" onClick={() => setMenuOpen(false)} className="grid h-10 w-10 place-items-center rounded-full hover:bg-paper-2" aria-label={t.close}>
+      <Overlay open={menuOpen} onClose={() => setMenuOpen(false)} labelledBy="mobile-menu-title" variant="sheet">
+        <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-line bg-paper px-5 py-4 sm:px-7">
+          <h2 id="mobile-menu-title" className="font-display text-xl font-bold tracking-tight sm:text-2xl">{t.allCategories}</h2>
+          <button type="button" onClick={() => setMenuOpen(false)} className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-paper-2 hover:bg-line" aria-label={t.close}>
             <CloseIcon />
           </button>
         </div>
-        <div className="flex-1 overflow-y-auto p-4">
-          <div className="mb-4 flex items-center justify-between rounded-2xl bg-card p-3">
-            <DistrictSelector />
-            <LanguageToggle />
-          </div>
-          <p className="mb-1 px-2 text-xs font-semibold text-ink-3">{t.allCategories}</p>
+        <div className="px-4 pb-5 pt-4 sm:px-7">
           <nav aria-label={t.allCategories}>
-            <ul>
+            <ul className="grid gap-2">
               {CATEGORIES.map((c) => (
                 <li key={c.id}>
                   <Link
                     href={`/category/${c.id}`}
                     onClick={() => setMenuOpen(false)}
-                    className="flex items-center justify-between rounded-xl px-2 py-3 text-[15px] font-medium hover:bg-paper-2"
+                    className={`group flex h-full min-h-20 items-center gap-3 rounded-2xl p-2.5 text-sm font-semibold transition-shadow hover:shadow-card ${c.tint}`}
                   >
-                    {c.name[lang]} <ChevronRight size={18} className="text-ink-3" />
+                    <ProductImage src={c.image} alt="" sizes="48px" className="h-14 w-12 shrink-0 rounded-t-full rounded-b-md" />
+                    <span className="min-w-0 flex-1">{c.name[lang]}</span>
+                    <ChevronRight size={16} className="shrink-0 text-ink-2" />
                   </Link>
                 </li>
               ))}
             </ul>
           </nav>
+          <div className="mt-5 flex items-center justify-between gap-2 border-t border-line pt-4">
+            <LanguageToggle />
+          </div>
           <div className="mt-4 space-y-1 border-t border-line pt-4 text-sm">
             <Link href="/account" onClick={() => setMenuOpen(false)} className="flex items-center gap-2 rounded-xl px-2 py-2.5 hover:bg-paper-2"><UserIcon size={18} /> {t.account}</Link>
             <Link href="/account/orders" onClick={() => setMenuOpen(false)} className="block rounded-xl px-2 py-2.5 hover:bg-paper-2">{t.footerTrack}</Link>
@@ -153,23 +134,33 @@ export function Header() {
 }
 
 function CategoryNav() {
-  const { t, lang } = useStore();
+  const { t } = useStore();
+  const pathname = usePathname();
+  const links = [
+    { href: "/deals", label: t.dailyDeals },
+    { href: "/new", label: t.newArrivals },
+    { href: "/popular", label: t.popularProducts },
+    { href: "/georgian", label: t.localPicks },
+  ];
+
   return (
-    <nav aria-label={t.allCategories} className="border-t border-line/70">
-      <ul className="no-scrollbar mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-3 py-0.5 text-sm sm:px-5">
-        <li>
-          <a href="#deals" className="flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-rose-50 px-3.5 font-semibold text-rose-700 hover:bg-rose">
-            <BoltIcon size={15} /> {t.dailyDeals}
-          </a>
-        </li>
-        {CATEGORIES.map((c) => (
-          <li key={c.id}>
-            <Link href={`/category/${c.id}`} className="flex min-h-11 min-w-11 shrink-0 items-center justify-center whitespace-nowrap rounded-full px-3 font-medium text-ink-2 hover:bg-paper-2 hover:text-ink">
-              {c.name[lang]}
-            </Link>
-          </li>
-        ))}
-      </ul>
+    <nav aria-label={t.allCategories} className="border-t border-line bg-paper-2">
+      <div className="mx-auto flex max-w-7xl items-center gap-5 sm:px-6">
+        <ul className="no-scrollbar flex min-w-0 items-center gap-1 overflow-x-auto px-2 text-sm sm:px-0">
+          {links.map(({ href, label }) => (
+            <li key={href} className="shrink-0">
+              <Link
+                href={href}
+                aria-current={pathname === href ? "page" : undefined}
+                className={`flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-t-[24px] px-4 font-semibold sm:px-6 ${pathname === href ? "bg-plum text-white hover:bg-plum-700" : "hover:text-plum"}`}
+              >
+                {href === "/deals" && <BoltIcon size={16} className={pathname === href ? "text-white" : "text-carmine"} />}
+                {label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </nav>
   );
 }

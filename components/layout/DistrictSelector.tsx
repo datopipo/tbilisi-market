@@ -6,7 +6,7 @@ import { CheckIcon, ChevronDown, ClockIcon, PinIcon } from "@/components/ui/icon
 import { DISTRICTS } from "@/lib/delivery";
 import { formatPrice } from "@/lib/format";
 
-type Props = { variant?: "header" | "inline" | "bar"; className?: string };
+type Props = { variant?: "header" | "inline" | "bar" | "search" | "night"; className?: string };
 
 /** Popover listbox to pick a Tbilisi delivery district. Persisted via the store. */
 export function DistrictSelector({ variant = "header", className = "" }: Props) {
@@ -62,10 +62,15 @@ export function DistrictSelector({ variant = "header", className = "" }: Props) 
             ? "flex items-center gap-2 rounded-xl px-2 py-1.5 text-left hover:bg-paper-2"
             : variant === "bar"
               ? "flex min-h-11 w-full items-center gap-2 rounded-xl px-1 text-left text-sm hover:bg-paper-2"
+              : variant === "night"
+                ? "flex min-h-11 items-center gap-1 rounded-md border border-transparent px-2 text-left text-plum hover:border-plum/40"
+              : variant === "search"
+                ? "inline-flex min-h-11 max-w-[60vw] items-center gap-1.5 rounded-full bg-blush px-4 text-sm font-semibold text-plum hover:bg-blush-2 hover:ring-1 hover:ring-plum/30 sm:max-w-none"
               : "inline-flex min-h-11 items-center gap-1.5 rounded-full border border-ink/15 bg-white px-3.5 text-sm font-semibold hover:border-ink"
         }
       >
-        <PinIcon size={variant === "header" ? 20 : 16} className="shrink-0 text-azul" />
+        <PinIcon size={variant === "header" || variant === "night" ? 20 : 16} className={`shrink-0 ${variant === "night" || variant === "search" ? "text-pom-700" : "text-azul"}`} />
+        {variant === "search" && <span className="sr-only">{t.deliverTo}:</span>}
         {variant === "bar" ? (
           <span className="flex min-w-0 flex-1 items-center gap-1.5">
             <span className="shrink-0 text-ink-3">{t.deliverTo}:</span>
@@ -80,6 +85,17 @@ export function DistrictSelector({ variant = "header", className = "" }: Props) 
               {district.name[lang]} <ChevronDown size={14} />
             </span>
           </span>
+        ) : variant === "night" ? (
+          <span className="leading-tight">
+            <span className="block text-[12px] text-plum/70">{t.deliverTo}</span>
+            <span className="flex items-center gap-1 text-sm font-bold">{district.name[lang]} <ChevronDown size={14} /></span>
+          </span>
+        ) : variant === "search" ? (
+          <>
+            <span className="truncate">{district.name[lang]}</span>
+            {district.sameDay && <span className="hidden whitespace-nowrap font-normal text-ink-2 lg:inline">· {lang === "ka" ? "დღესვე" : "today"}</span>}
+            <ChevronDown size={14} className="shrink-0" />
+          </>
         ) : (
           <>
             {district.name[lang]} <ChevronDown size={14} />

@@ -11,7 +11,7 @@ const ka = {
   topbarSupport: "მხარდაჭერა",
   topbarSell: "გაყიდე მარკეტზე",
 
-  searchPlaceholder: "მოძებნე პროდუქტი, ბრენდი ან კატეგორია…",
+  searchPlaceholder: "მოძებნე პროდუქტი ან ბრენდი",
   searchLabel: "ძებნა",
   searchButton: "ძებნა",
   searchNoResults: "ვერაფერი მოიძებნა",
@@ -187,7 +187,7 @@ const en: Dict = {
   topbarSupport: "Support",
   topbarSell: "Sell on Market",
 
-  searchPlaceholder: "Search products, brands or categories…",
+  searchPlaceholder: "Search products or brands",
   searchLabel: "Search",
   searchButton: "Search",
   searchNoResults: "No results found",

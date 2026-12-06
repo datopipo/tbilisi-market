@@ -74,7 +74,7 @@ export function HeroBanners() {
         onFocus={() => setHovered(true)}
         onBlur={() => setHovered(false)}
       >
-        <div className="relative h-[476px] min-[380px]:h-[436px] sm:h-[440px]">
+        <div className="relative h-[476px] min-[380px]:h-[436px] sm:h-[440px] lg:h-full lg:min-h-[440px]">
           {SLIDES.map((s, i) => {
             const c = copy[i];
             const active = i === index;
@@ -110,7 +110,7 @@ export function HeroBanners() {
                     <Link
                       href={s.href}
                       tabIndex={active ? 0 : -1}
-                      className="mt-4 inline-flex h-12 w-fit shrink-0 sm:mt-6 items-center gap-2 rounded-full bg-ink px-6 font-semibold text-white transition hover:bg-azul"
+                      className="mt-4 inline-flex h-12 w-fit shrink-0 sm:mt-6 items-center gap-2 rounded-full bg-plum px-6 font-semibold text-white transition hover:bg-plum-700"
                     >
                       {c.cta} <ArrowRight size={18} />
                     </Link>
@@ -132,7 +132,7 @@ export function HeroBanners() {
                 aria-current={i === index}
                 className="group grid h-11 w-11 place-items-center"
               >
-                <span className={`block h-2.5 rounded-full transition-all ${i === index ? "w-8 bg-ink" : "w-2.5 bg-ink/30 group-hover:bg-ink/60"}`} />
+                <span className={`block h-2.5 rounded-full transition-all ${i === index ? "w-8 bg-plum" : "w-2.5 bg-plum/30 group-hover:bg-plum/60"}`} />
               </button>
             ))}
             <button

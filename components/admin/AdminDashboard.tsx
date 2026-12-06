@@ -11,8 +11,7 @@ import { useMarket } from "@/components/market/useMarket";
 import { useVisiblePolling } from "@/components/hooks/useVisiblePolling";
 import type { MarketOrder } from "@/lib/marketplace";
 import { formatPrice } from "@/lib/format";
-import { LogoMark } from "@/components/ui/icons";
-import { Wordmark } from "@/components/ui/Wordmark";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { DemoNote, MarketOverview, OrdersView, PromosView, SellersView } from "./AdminMarket";
 import { DispatchView } from "./DispatchView";
 
@@ -189,7 +188,7 @@ export function AdminDashboard({ initialView = "Overview" }: { initialView?: Vie
 
   if (auth !== "ready") return <main lang={lang} className={s.login}>
     <section className={s.loginCard}>
-      <span className={s.loginBrand}><LogoMark size={52} /><Wordmark height={42} /></span>
+      <span className={s.loginBrand}><BrandLogo height={72} /></span>
       <p className={s.eyebrow}>{tx("ადმინისტრირება", "Admin")}</p>
       <h1>{tx("მარკეტის მართვა", "Run the market")}</h1><p className={s.muted}>{tx("მართეთ კატალოგი, მაღაზიები და შეკვეთები, განაახლეთ მარაგი და შეამოწმეთ იმპორტი.", "Manage the catalog, shops and orders, keep stock up to date and review supplier imports.")}</p>
       {auth === "loading" ? <p role="status">{tx("სესიის შემოწმება…", "Checking your session…")}</p> : auth === "setup" ? <div className={s.banner}>{tx("ადმინისტრატორის წვდომა ჯერ არ არის გამართული. სერვერზე დააყენეთ ", "Admin access isn’t configured yet. Set the server’s ")}<code>ADMIN_PASSWORD</code>{tx(" (შემთხვევითი პაროლი, მინიმუმ 20 სიმბოლო) და თავიდან გამოაქვეყნეთ საიტი.", " to a random password of at least 20 characters, then redeploy.")}</div> :
@@ -218,7 +217,7 @@ export function AdminDashboard({ initialView = "Overview" }: { initialView?: Vie
   const head = HEADINGS[view][lang];
   return <div className={s.app} lang={lang}>
     <aside className={s.sidebar}>
-      <Link href="/admin" className={s.brand} aria-label="თბილისი მარკეტი · ადმინისტრირება"><span className={s.brandRow}><LogoMark size={42} /><Wordmark height={36} /></span><small>{tx("ადმინისტრირება", "Admin workspace")}</small></Link>
+      <Link href="/admin" className={s.brand} aria-label="თბილისი მარკეტი · ადმინისტრირება"><span className={s.brandRow}><BrandLogo height={52} /></span><small>{tx("ადმინისტრირება", "Admin workspace")}</small></Link>
       <p className={s.navLabel}>{tx("მართვა", "Manage")}</p>
       <nav aria-label={tx("ადმინის მენიუ", "Admin navigation")}>{VIEWS.map(({ id: item, icon }) => { const badge = item === "Import report" ? report.summary.errors : item === "Sellers" ? pendingShops : item === "Orders" ? openOrders : 0; return <button key={item} aria-current={view === item ? "page" : undefined} onClick={() => setView(item)}><span aria-hidden="true">{icon}</span>{viewName(item)}{badge > 0 && <b aria-label={tx(`${badge} საჭიროებს ყურადღებას`, `${badge} need attention`)}>{badge}</b>}</button>; })}</nav>
       <div className={s.sideBottom}><div className={s.storeBadge}><span className={s.dot} />{catalog?.storage ?? tx("კავშირი…", "Connecting…")}<small>{tx("კატალოგის მუდმივი საცავი", "Persistent catalog workspace")}</small></div><Link href="/">{tx("მაღაზიის ნახვა", "Open storefront")}</Link><Link href="/store">{tx("გამყიდველის დაფა", "Seller board")}</Link><button onClick={logout} disabled={busy}>{tx("გასვლა", "Sign out")}</button></div>

@@ -128,7 +128,7 @@ function ContactBlock() {
             <textarea id="cf-message" rows={4} value={form.message} aria-invalid={Boolean(errors.message)} onChange={(e) => setForm({ ...form, message: e.target.value })} placeholder={tx("მაგ. შეკვეთის ნომერი და შეკითხვა", "E.g. your order number and question")} className={`${input} py-3`} />
             {errors.message && <p className="mt-1 flex items-center gap-1 text-xs text-carmine"><AlertIcon size={14} /> {errors.message}</p>}
           </div>
-          <button type="submit" disabled={state === "sending"} className="min-h-12 rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul disabled:opacity-70">{state === "sending" ? tx("იგზავნება…", "Sending…") : tx("გაგზავნა", "Send message")}</button>
+          <button type="submit" disabled={state === "sending"} className="min-h-12 rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600 disabled:opacity-70">{state === "sending" ? tx("იგზავნება…", "Sending…") : tx("გაგზავნა", "Send message")}</button>
         </form>
       )}
     </div>

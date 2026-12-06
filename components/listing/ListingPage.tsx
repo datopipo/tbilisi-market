@@ -138,7 +138,7 @@ export function ListingPage({ title, subtitle, crumbs, category, collection, sea
               <div className="mt-6 flex flex-col items-center gap-3 rounded-[28px] border border-dashed border-line bg-card px-6 py-14 text-center">
                 <p className="font-display text-xl font-bold">{tx("ამ ფილტრებით ვერაფერი მოიძებნა", "Nothing matches these filters")}</p>
                 <p className="text-sm text-ink-3">{tx("მოხსენი ერთ-ერთი ფილტრი ან გაასუფთავე ყველა.", "Remove a filter or clear them all.")}</p>
-                <button type="button" onClick={clearAll} className="mt-1 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white hover:bg-azul">
+                <button type="button" onClick={clearAll} className="mt-1 rounded-full bg-buy px-5 py-3 text-sm font-semibold text-night hover:bg-buy-600">
                   {tx("ფილტრების გასუფთავება", "Clear filters")}
                 </button>
               </div>
@@ -177,7 +177,7 @@ export function ListingPage({ title, subtitle, crumbs, category, collection, sea
               {tx("გასუფთავება", "Clear")}
             </button>
           )}
-          <button type="button" onClick={() => setDrawer(false)} className="min-h-12 flex-1 rounded-full bg-ink px-4 text-sm font-semibold text-white hover:bg-azul">
+          <button type="button" onClick={() => setDrawer(false)} className="min-h-12 flex-1 rounded-full bg-buy px-4 text-sm font-semibold text-night hover:bg-buy-600">
             {tx(`ნახე ${results.length} პროდუქტი`, `Show ${results.length} products`)}
           </button>
         </div>
@@ -203,7 +203,7 @@ function EmptyScope({ search, q }: { search?: boolean; q?: string }) {
             <Link key={s} href={`/search?q=${encodeURIComponent(s)}`} className="inline-flex min-h-11 items-center rounded-full border border-line px-4 text-sm text-ink-2 hover:border-azul hover:text-azul">{s}</Link>
           ))
         ) : (
-          <Link href="/deals" className="inline-flex min-h-12 items-center rounded-full bg-ink px-5 text-sm font-semibold text-white hover:bg-azul">{tx("დღის შეთავაზებები", "Today's deals")}</Link>
+          <Link href="/deals" className="inline-flex min-h-12 items-center rounded-full bg-buy px-5 text-sm font-semibold text-night hover:bg-buy-600">{tx("დღის შეთავაზებები", "Today's deals")}</Link>
         )}
       </div>
     </div>

@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useStore } from "@/components/providers/StoreProvider";
-import { AlertIcon, CheckIcon, LogoMark, PhoneIcon, PinIcon, ClockIcon } from "@/components/ui/icons";
-import { Wordmark } from "@/components/ui/Wordmark";
+import { AlertIcon, CheckIcon, PhoneIcon, PinIcon, ClockIcon } from "@/components/ui/icons";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { CATEGORIES } from "@/lib/categories";
 import { SUPPORT_PHONE } from "./Header";
 
@@ -26,7 +26,7 @@ function Newsletter() {
   }
 
   return (
-    <section aria-labelledby="newsletter-title" className="relative overflow-hidden rounded-[28px] bg-rose px-6 py-8 text-ink sm:px-10 sm:py-10">
+    <section aria-labelledby="newsletter-title" className="relative overflow-hidden rounded-[28px] border border-plum/15 bg-ochre-50 px-6 py-8 text-ink sm:px-10 sm:py-10">
       <div className="grid min-w-0 grid-cols-1 items-center gap-6 lg:grid-cols-2">
         <div className="min-w-0">
           <h2 id="newsletter-title" className="font-display text-[22px] font-bold leading-tight sm:text-3xl">{t.newsletterTitle}</h2>
@@ -53,7 +53,7 @@ function Newsletter() {
             <button
               type="submit"
               disabled={state === "loading"}
-              className="h-12 rounded-full bg-ink px-7 font-semibold text-white transition hover:bg-azul disabled:opacity-70"
+              className="h-12 rounded-full bg-plum px-7 font-semibold text-paper transition hover:bg-plum-700 disabled:opacity-70"
             >
               {state === "loading" ? "…" : t.subscribe}
             </button>
@@ -94,8 +94,7 @@ export function Footer() {
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Link href="/" className="inline-flex min-h-11 items-center gap-0" aria-label={t.brand}>
-              <LogoMark size={46} />
-              <Wordmark height={37} />
+              <BrandLogo height={62} />
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-2">{t.footerAbout}</p>
             <ul className="mt-3 space-y-1 text-sm text-ink-2">
@@ -113,7 +112,7 @@ export function Footer() {
           <p>{t.footerDemoNote}</p>
           <div className="flex items-center gap-2" aria-label={t.footerPayment}>
             {["VISA", "Mastercard", "Apple Pay", lang === "ka" ? "ნაღდი" : "Cash"].map((m) => (
-              <span key={m} className="rounded-md border border-line bg-card px-2 py-1 text-[10px] font-bold text-ink-2">{m}</span>
+              <span key={m} className="rounded-md border border-line bg-card px-2 py-1 text-xs font-bold text-ink-2">{m}</span>
             ))}
           </div>
         </div>

@@ -6,9 +6,9 @@ import { usePathname } from "next/navigation";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { useStore } from "@/components/providers/StoreProvider";
 import { useMarket, type MarketSeller } from "@/components/market/useMarket";
-import { CartIcon, GlobeIcon, LogoMark, WalletIcon } from "@/components/ui/icons";
+import { CartIcon, GlobeIcon, WalletIcon } from "@/components/ui/icons";
 import { getDistrict } from "@/lib/delivery";
-import { Wordmark } from "@/components/ui/Wordmark";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { NotificationsButton, useLiveSaleAlerts } from "./SaleNotifications";
 
 type Board = ReturnType<typeof useMarket> & { seller: MarketSeller };
@@ -67,7 +67,7 @@ export function StoreShell({ children }: { children: ReactNode }) {
   return <div className="min-h-dvh bg-paper">
     <header className="sticky top-0 z-30 border-b border-line bg-card/95 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-2.5 sm:px-6">
-        <Link href="/store" className="flex min-w-0 shrink items-center gap-0" aria-label={tx("თბილისი მარკეტი · გამყიდველის დაფა", "Tbilisi Market · Seller board")}><LogoMark size={40} /><Wordmark height={29} className="hidden sm:block" /></Link>
+        <Link href="/store" className="flex min-w-0 shrink items-center gap-0" aria-label={tx("თბილისი მარკეტი · გამყიდველის დაფა", "Tbilisi Market · Seller board")}><BrandLogo height={46} /></Link>
         <div className="ml-auto min-w-0 text-right leading-tight">
           <p className="truncate text-sm font-semibold">{seller.settings.name[lang]}</p>
           <p className="truncate text-xs text-ink-3">{tx("გამყიდველის დაფა", "Seller board")}{market.sharedCommerce ? "" : tx(" · დემო", " · demo")}</p>
@@ -106,7 +106,7 @@ function SellerSignIn({ market }: { market: ReturnType<typeof useMarket> }) {
     <div className="min-h-dvh bg-paper px-4 py-10 sm:py-16">
       <div className="mx-auto max-w-2xl">
         <div className="flex items-center justify-between gap-3">
-          <Link href="/" className="flex items-center gap-0" aria-label="თბილისი მარკეტი"><LogoMark size={46} /><Wordmark height={38} /></Link>
+          <Link href="/" className="flex items-center gap-0" aria-label="თბილისი მარკეტი"><BrandLogo height={62} /></Link>
         </div>
         <h1 className="mt-10 font-display text-3xl font-semibold tracking-tight sm:text-4xl">{tx("გამყიდველის დაფა", "Seller board")}</h1>
         <p className="mt-3 max-w-prose text-ink-2">{tx("შეკვეთების მიღება, მარაგის განახლება და გადახდების ნახვა ერთ სივრცეში.", "Take orders, keep stock up to date and see your payouts in one place.")}</p>

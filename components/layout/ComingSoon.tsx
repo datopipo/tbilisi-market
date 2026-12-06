@@ -13,7 +13,7 @@ export function ComingSoon() {
       </span>
       <h1 className="mt-5 font-display text-3xl font-semibold">{t.comingTitle}</h1>
       <p className="mt-3 text-ink-2">{t.comingText}</p>
-      <Link href="/" className="mt-7 inline-flex h-12 items-center gap-2 rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">
+      <Link href="/" className="mt-7 inline-flex h-12 items-center gap-2 rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">
         {t.backHome} <ArrowRight size={18} />
       </Link>
     </div>

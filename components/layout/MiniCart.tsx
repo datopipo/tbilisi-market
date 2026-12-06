@@ -33,7 +33,7 @@ export function MiniCart() {
           </div>
           <p className="font-display text-lg font-semibold">{t.cartEmptyTitle}</p>
           <p className="text-sm text-ink-2">{t.cartEmptyText}</p>
-          <button type="button" onClick={close} className="mt-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white hover:bg-azul">
+          <button type="button" onClick={close} className="mt-2 rounded-full bg-buy px-5 py-3 text-sm font-semibold text-night hover:bg-buy-600">
             {t.continueShopping}
           </button>
         </div>
@@ -111,7 +111,7 @@ export function MiniCart() {
               <Link href="/cart" onClick={close} className="order-2 inline-flex min-h-12 items-center justify-center rounded-full border border-ink px-4 py-2 text-center text-sm font-semibold leading-tight hover:bg-paper-2 min-[400px]:order-1">
                 {t.viewCart}
               </Link>
-              <Link href="/checkout" onClick={close} className="order-1 inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-4 py-2 text-center text-sm font-semibold leading-tight text-white hover:bg-azul min-[400px]:order-2">
+              <Link href="/checkout" onClick={close} className="order-1 inline-flex min-h-12 items-center justify-center rounded-full bg-buy px-4 py-2 text-center text-sm font-semibold leading-tight text-night hover:bg-buy-600 min-[400px]:order-2">
                 {t.checkout}
               </Link>
             </div>

@@ -121,7 +121,7 @@ export function ProductPurchase({ product, onDone, showBuyNow }: { product: Prod
           type="button"
           onClick={add}
           disabled={soldOut || variantUnavailable}
-          className={`inline-flex h-12 min-w-[200px] flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 font-semibold text-white [&>svg]:shrink-0 transition disabled:cursor-not-allowed disabled:bg-ink-3 ${added ? "bg-leaf" : "bg-ink hover:bg-azul"}`}
+          className={`inline-flex h-12 min-w-[200px] flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 font-semibold [&>svg]:shrink-0 transition disabled:cursor-not-allowed disabled:bg-ink-3 disabled:text-white ${added ? "bg-leaf text-white" : "bg-buy text-night hover:bg-buy-600"}`}
         >
           {added ? <CheckIcon /> : <CartIcon />}
           {soldOut ? t.outOfStock : added ? t.addedToCart : t.addToCartLong}
@@ -141,7 +141,7 @@ export function ProductPurchase({ product, onDone, showBuyNow }: { product: Prod
           type="button"
           onClick={buyNow}
           disabled={variantUnavailable}
-          className="inline-flex h-12 items-center justify-center rounded-full border-[1.5px] border-ink font-semibold text-ink hover:bg-paper-2 disabled:opacity-50"
+          className="inline-flex h-12 items-center justify-center rounded-full bg-now font-semibold text-night hover:bg-now-600 disabled:opacity-50"
         >
           {tx("ახლავე ყიდვა", "Buy now")}
         </button>

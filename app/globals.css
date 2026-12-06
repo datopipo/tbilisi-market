@@ -2,29 +2,50 @@
 
 @theme {
   /* Alfama pastel — Tbilisi Market brand tokens */
-  --color-paper: #fffbf6;     /* limestone: page background */
-  --color-paper-2: #f8f0e8;   /* sand: quiet surfaces, image wells */
+  --color-paper: #f8f8f4;   /* porcelain: page background */
+  --color-paper-2: #eceff3;   /* quiet surfaces, image wells */
   --color-card: #ffffff;
-  --color-ink: #22223a;       /* fado ink: text + primary buttons */
-  --color-ink-2: #4a4860;
-  --color-ink-3: #67657a;
-  --color-line: #ebe1d8;
+  --color-ink: #1b2340;   /* text */
+  --color-ink-2: #444b66;
+  --color-ink-3: #5f6680;
+  --color-line: #dfe3e8;
 
-  --color-rose: #f2c6c2;      /* façade rose: brand surface */
-  --color-rose-50: #fcedea;
-  --color-rose-700: #9e4a45;
-  --color-ochre: #ebc66e;     /* ochre: highlights, free-delivery */
-  --color-ochre-50: #fbf2da;
+  --color-rose: #f4d3ce;      /* façade rose: brand surface */
+  --color-rose-50: #fbedeb;
+  --color-rose-700: #a33a30;
+  --color-ochre: #f0c35a;     /* ochre: highlights, free-delivery */
+  --color-ochre-50: #fbf3dc;
   --color-ochre-700: #8a6413;
   --color-star: #b07a17;
-  --color-mint: #a9d1be;
-  --color-mint-50: #e6f2ec;
-  --color-sky: #9cc0e2;
-  --color-sky-50: #e6eff8;
+  --color-mint: #bfe0dc;
+  --color-mint-50: #e8f4f2;
+  --color-sky: #c9d6f2;
+  --color-sky-50: #e8eef9;
 
-  --color-azul: #2b5788;      /* azulejo blue: links, focus, active */
-  --color-carmine: #b0353f;   /* deals, discounts, low stock, errors */
+  --color-azul: #1f3a8a;      /* azulejo blue: links, focus, active */
+  --color-carmine: #c0392b;   /* deals, discounts, low stock, errors */
   --color-leaf: #2e7451;      /* in stock, success */
+  /* Market buttons: bright retail blue for main actions, sun yellow for cart and search */
+  --color-market: #0071dc;
+  --color-market-700: #004f9a;
+  /* Storefront chrome: pastel blush header, warm shelf page, butter action buttons, plum text */
+  --color-blush: #dfe6f5;   /* pale cobalt surface */
+  --color-blush-2: #ebf0f9;   /* header sub-bar */
+  --color-blush-3: #f4f7fc;   /* phone district strip */
+  --color-plum: #1f3a8a;   /* Minankari cobalt: brand, links, chips */
+  --color-plum-700: #142a6a;
+  --color-butter: #f0c35a;   /* enamel gold: search button, logo tag */
+  --color-butter-600: #e0ad3c;
+  --color-pom: #e0414f;       /* pomegranate accent */
+  --color-pom-700: #c0392b;   /* cart count, deals bolt */
+  --color-night: #1f3a8a;   /* text on action buttons (cobalt) */
+  --color-shelf: #f1f3f6;     /* warm page behind white panels */
+  --color-buy: #f0c35a;   /* primary action: gold */
+  --color-buy-600: #e0ad3c;
+  --color-now: #c9d6f2;   /* buy now: pale cobalt */
+  --color-coral: #f0c35a;   /* hero district highlight */
+  --color-now-600: #b3c4ec;
+  --container-shop: 1440px;   /* one content width for the storefront */
 
   --font-sans: var(--font-sans-ge), "Noto Sans Georgian", "DejaVu Sans", system-ui, sans-serif;
   --font-display: var(--font-sans-ge), "Noto Sans Georgian", "DejaVu Sans", system-ui, sans-serif;

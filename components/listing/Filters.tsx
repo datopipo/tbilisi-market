@@ -99,7 +99,7 @@ export function FiltersPanel({ filters, onChange, base, subOptions }: Props) {
             {tx("მდე", "To")}
             <input inputMode="numeric" value={max} onChange={(e) => setMax(e.target.value.replace(/[^\d.]/g, ""))} onBlur={applyPrice} placeholder={String(hi)} aria-invalid={Boolean(priceError)} className="mt-1 h-11 w-full rounded-xl border border-line bg-card px-3 text-sm text-ink focus:border-azul focus:outline-none" />
           </label>
-          <button type="submit" className="h-11 rounded-xl bg-ink px-3 text-sm font-semibold text-white hover:bg-azul">OK</button>
+          <button type="submit" className="h-11 rounded-xl bg-buy px-3 text-sm font-semibold text-night hover:bg-buy-600">OK</button>
         </form>
         {priceError && <p className="mt-1.5 text-xs text-carmine" role="alert">{tx("„დან“ უნდა იყოს „მდე“-ზე ნაკლები", "“From” must be less than “To”")}</p>}
       </Group>

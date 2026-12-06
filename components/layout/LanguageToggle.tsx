@@ -21,7 +21,7 @@ export function LanguageToggle({ className = "" }: { className?: string }) {
           aria-label={o.full}
           lang={o.id}
           onClick={() => setLang(o.id)}
-          className={`rounded-full px-2.5 py-1 text-xs font-semibold transition ${lang === o.id ? "bg-ink text-white" : "text-ink-2 hover:text-ink"}`}
+          className={`inline-flex min-h-8 min-w-10 items-center justify-center rounded-full px-3 text-[13px] font-semibold transition ${lang === o.id ? "bg-plum text-white" : "text-ink-2 hover:text-ink"}`}
         >
           {o.label}
         </button>

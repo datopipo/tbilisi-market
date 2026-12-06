@@ -16,7 +16,7 @@ export function NotFoundView() {
       <h1 className="mt-6 font-display text-3xl font-bold">{tx("გვერდი ვერ მოიძებნა", "Page not found")}</h1>
       <p className="mt-3 text-ink-2">{tx("ბმული შეიძლება შეიცვალა ან წაიშალა. მოძებნე პროდუქტი ან დაბრუნდი მთავარზე.", "The link may have changed or been removed. Search for a product or go back home.")}</p>
       <SearchBar className="mt-6 w-full" />
-      <Link href="/" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{tx("მთავარ გვერდზე", "Back to homepage")}</Link>
+      <Link href="/" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{tx("მთავარ გვერდზე", "Back to homepage")}</Link>
     </div>
   );
 }

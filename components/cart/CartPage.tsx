@@ -32,7 +32,7 @@ export function CartPage() {
           <span className="grid h-20 w-20 place-items-center rounded-full bg-rose-50 text-rose-700"><CartIcon size={34} /></span>
           <p className="font-display text-xl font-bold">{t.cartEmptyTitle}</p>
           <p className="text-sm text-ink-3">{tx("დაამატე პროდუქტები და შეკვეთა რამდენიმე წუთში გააფორმე.", "Add products and check out in a couple of minutes.")}</p>
-          <Link href="/" className="mt-1 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{t.continueShopping}</Link>
+          <Link href="/" className="mt-1 inline-flex min-h-12 items-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{t.continueShopping}</Link>
         </div>
       ) : (
         <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start">
@@ -80,7 +80,7 @@ export function CartPage() {
             <OrderSummary>
               <div className="flex flex-wrap items-center gap-2 text-sm text-ink-2">{t.deliverTo}: <DistrictSelector variant="inline" /></div>
               <PromoCodeField />
-              <Link href="/checkout" className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{t.checkout}</Link>
+              <Link href="/checkout" className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{t.checkout}</Link>
               <Link href="/" className="inline-flex min-h-11 w-full items-center justify-center text-sm font-semibold text-azul hover:underline">{t.continueShopping}</Link>
             </OrderSummary>
           </aside>

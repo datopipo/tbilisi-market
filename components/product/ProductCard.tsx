@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useStore } from "@/components/providers/StoreProvider";
-import { CartIcon, CheckIcon, HeartIcon, TruckIcon } from "@/components/ui/icons";
+import { CartIcon, CheckIcon, HeartIcon } from "@/components/ui/icons";
 import type { Product } from "@/lib/types";
 import { ProductImage } from "./ProductImage";
 import { DiscountBadge, Price, Rating } from "./Price";
@@ -53,7 +53,7 @@ export function ProductCard({ product, priority, className = "" }: Props) {
         <div className="pointer-events-none absolute left-2.5 top-2.5 flex flex-col items-start gap-1">
           <DiscountBadge price={product.price} oldPrice={product.oldPrice} />
           {product.madeInGeorgia && (
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/95 py-0.5 pl-1 pr-2 text-[11px] font-semibold text-ink shadow-sm" title={t.madeInGeorgiaLong}>
+            <span className="inline-flex items-center gap-1 rounded-full bg-white/95 py-0.5 pl-1 pr-2 text-xs font-semibold text-ink shadow-sm" title={t.madeInGeorgiaLong}>
               <svg width="14" height="10" viewBox="0 0 30 20" aria-hidden="true" className="rounded-[2px] ring-1 ring-black/10">
                 <rect width="30" height="20" fill="#fff" />
                 <path d="M13 0h4v20h-4zM0 8h30v4H0z" fill="#e8112d" />
@@ -80,32 +80,25 @@ export function ProductCard({ product, priority, className = "" }: Props) {
       <div className="flex flex-1 flex-col gap-1.5 p-3 sm:p-4">
         <p className="text-xs font-medium text-ink-3">{product.brand}</p>
         <h3 className="text-sm font-semibold leading-snug text-ink">
-          <button type="button" onClick={() => openQuickView(product.id)} className="line-clamp-2 block min-h-11 w-full text-left hover:text-azul">
+          <button type="button" onClick={() => openQuickView(product.id)} className="line-clamp-2 block min-h-11 w-full text-left hover:text-plum hover:underline">
             {name}
           </button>
         </h3>
         {product.rating !== undefined && <Rating rating={product.rating} count={product.reviewCount ?? 0} compact />}
         <div className="mt-auto pt-1">
           <Price price={product.price} oldPrice={product.oldPrice} />
-          <p className={`mt-1 flex items-center gap-1 text-xs ${soldOut ? "text-ink-3" : lowStock ? "text-carmine" : "text-leaf"}`}>
-            {soldOut ? (
-              t.outOfStock
-            ) : lowStock ? (
-              <span>{t.onlyLeft} <span className="whitespace-nowrap">{product.stock} {t.pcs}</span></span>
-            ) : (
-              <>
-                <TruckIcon size={14} />
-                {lang==="ka"?"მიტანის პირობები შეკვეთისას":"Delivery options at checkout"}
-              </>
-            )}
-          </p>
+          {lowStock && (
+            <p className="mt-1 text-xs font-medium text-carmine">
+              {t.onlyLeft} <span className="whitespace-nowrap">{product.stock} {t.pcs}</span>
+            </p>
+          )}
         </div>
         <button
           type="button"
           onClick={handleAdd}
           disabled={soldOut}
           className={`mt-2 inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full px-3 py-1.5 text-center text-[13px] font-semibold leading-tight sm:text-sm transition disabled:cursor-not-allowed disabled:bg-paper-2 disabled:text-ink-3 ${
-            justAdded ? "bg-leaf text-white" : "bg-ink text-white hover:bg-azul"
+            justAdded ? "bg-leaf text-white" : "bg-buy text-night hover:bg-buy-600"
           }`}
         >
           {soldOut ? null : justAdded ? <CheckIcon size={17} className="shrink-0" /> : <CartIcon size={17} className="shrink-0" />}

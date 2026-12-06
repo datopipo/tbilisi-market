@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useStore } from "@/components/providers/StoreProvider";
 import { ProductCard, ProductCardSkeleton } from "@/components/product/ProductCard";
 import { ProductImage } from "@/components/product/ProductImage";
-import { ArrowRight, EyeIcon } from "@/components/ui/icons";
 import { unsplash } from "@/lib/categories";
 import { getProduct } from "@/lib/products";
 import type { Product } from "@/lib/types";
@@ -12,9 +11,24 @@ import { ProductRail } from "./ProductRail";
 import { Section } from "./Section";
 import { useProducts } from "./useProducts";
 
+/** The landing page only promotes things people can buy right now. */
+export function inStock(products: Product[]) {
+  return products.filter((p) => p.stock > 0);
+}
+
+/** Hides the last cards that would sit alone on a row: 2 columns on phones, 3 on tablets, 5 on desktop. */
+function gridHide(i: number, n: number) {
+  const cls: string[] = [];
+  if (i >= n - (n % 2)) cls.push("max-sm:hidden");
+  if (i >= n - (n % 3)) cls.push("sm:max-lg:hidden");
+  if (n >= 5 && i >= n - (n % 5)) cls.push("lg:hidden");
+  return cls.join(" ") || undefined;
+}
+
 export function PopularProducts() {
   const { t } = useStore();
   const { state, retry } = useProducts("popular");
+  const popular = state.status === "ready" ? inStock(state.products).slice(0, 10) : [];
   return (
     <Section id="popular" title={t.popularProducts} subtitle={t.popularSub} demoNote={t.demoRatingsNote} href="/popular" linkLabel={t.viewAll}>
       {state.status === "error" ? (
@@ -27,8 +41,8 @@ export function PopularProducts() {
                   <ProductCardSkeleton />
                 </li>
               ))
-            : state.products.slice(0, 10).map((p) => (
-                <li key={p.id}>
+            : popular.map((p, i) => (
+                <li key={p.id} className={gridHide(i, popular.length)}>
                   <ProductCard product={p} />
                 </li>
               ))}
@@ -41,7 +55,7 @@ export function PopularProducts() {
 export function LocalPicks() {
   const { t } = useStore();
   const { state, retry } = useProducts("georgian");
-  if (state.status === "ready" && state.products.length < 3) return null;
+  if (state.status === "ready" && inStock(state.products).length < 3) return null;
   return (
     <Section id="georgian" title={t.localPicks} subtitle={t.localPicksSub} href="/georgian" linkLabel={t.viewAll}>
       <ProductRail
@@ -49,7 +63,7 @@ export function LocalPicks() {
         loading={state.status === "loading"}
         error={state.status === "error"}
         onRetry={retry}
-        products={state.status === "ready" ? state.products : undefined}
+        products={state.status === "ready" ? inStock(state.products) : undefined}
       />
     </Section>
   );
@@ -58,7 +72,7 @@ export function LocalPicks() {
 export function NewArrivals() {
   const { t } = useStore();
   const { state, retry } = useProducts("new");
-  if (state.status === "ready" && state.products.length === 0) return null;
+  if (state.status === "ready" && inStock(state.products).length === 0) return null;
   return (
     <Section id="new" title={t.newArrivals} subtitle={t.newArrivalsSub} href="/new" linkLabel={t.viewAll}>
       <ProductRail
@@ -75,6 +89,8 @@ export function NewArrivals() {
 export function RecentlyViewed() {
   const { t, recent, clearRecent, hydrated } = useStore();
   const products = recent.map(getProduct).filter((p): p is Product => Boolean(p));
+  // New visitors have nothing here yet, so the section only appears once they've looked at something.
+  if (!hydrated || products.length === 0) return null;
 
   return (
     <Section
@@ -89,21 +105,7 @@ export function RecentlyViewed() {
         ) : null
       }
     >
-      {!hydrated ? (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6" aria-hidden="true">
-          {Array.from({ length: 2 }).map((_, i) => <ProductCardSkeleton key={i} />)}
-        </div>
-      ) : products.length === 0 ? (
-        <div className="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-line bg-card/60 px-6 py-10 text-center">
-          <span className="grid h-14 w-14 place-items-center rounded-full bg-paper-2 text-ink-3">
-            <EyeIcon size={26} />
-          </span>
-          <p className="font-semibold text-ink">{t.recentlyEmptyTitle}</p>
-          <p className="max-w-sm text-sm text-ink-3">{t.recentlyEmptyText}</p>
-        </div>
-      ) : (
-        <ProductRail label={t.recentlyViewed} products={products} />
-      )}
+      <ProductRail label={t.recentlyViewed} products={products} />
     </Section>
   );
 }
@@ -115,30 +117,27 @@ export function PromoPair() {
     {
       href: "/category/beauty-care",
       image: unsplash("1556228578-8c89e6adf883", 1000),
-      eyebrow: lang === "ka" ? "ზამთრის მოვლა" : "Winter care",
-      title: lang === "ka" ? "კანის მოვლა ცივი დღეებისთვის — 20%‑მდე ფასდაკლება" : "Skincare for cold days — up to 20% off",
+      title: lang === "ka" ? "კანის მოვლა ცივი დღეებისთვის, 20%‑მდე ფასდაკლებით" : "Skincare for cold days, up to 20% off",
+      cta: lang === "ka" ? "კანის მოვლის ნახვა" : "Shop skincare",
       tone: "bg-rose",
     },
     {
       href: "/category/kids",
       image: unsplash("1587654780291-39c9404d746b", 1000),
-      eyebrow: lang === "ka" ? "საახალწლო საჩუქრები" : "New Year gifts",
-      title: lang === "ka" ? "სათამაშოები, რომლებიც ბავშვებს გაახარებს" : "Toys that kids will love",
-      tone: "bg-ochre",
+      title: lang === "ka" ? "საახალწლო სათამაშოები, რომლებიც ბავშვებს გაახარებს" : "New Year toys that kids will love",
+      cta: lang === "ka" ? "სათამაშოების ნახვა" : "Shop toys",
+      tone: "bg-ochre-50",
     },
   ];
   return (
-    <div className="mx-auto mt-12 grid max-w-7xl gap-4 px-4 sm:mt-16 sm:px-6 md:grid-cols-2">
+    <div className="mx-auto mt-10 grid max-w-7xl gap-4 px-4 sm:mt-16 sm:px-6 md:grid-cols-2">
       {tiles.map((tile) => (
-        <Link key={tile.href} href={tile.href} className={`group grid grid-cols-[1fr_40%] overflow-hidden rounded-[28px] ${tile.tone}`}>
+        <Link key={tile.href} href={tile.href} className={`group grid grid-cols-1 overflow-hidden rounded-[28px] min-[480px]:grid-cols-[1fr_40%] ${tile.tone}`}>
           <div className="flex flex-col justify-center p-6 sm:p-8">
-            <p className="text-sm font-semibold text-ink-2">{tile.eyebrow}</p>
-            <p className="mt-2 font-display text-xl font-semibold leading-snug text-ink sm:text-2xl">{tile.title}</p>
-            <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-ink group-hover:underline">
-              {lang === "ka" ? "ნახვა" : "Shop now"} <ArrowRight size={16} />
-            </span>
+            <p className="font-[family-name:var(--font-serif-ge)] text-xl font-bold leading-snug text-plum sm:text-2xl">{tile.title}</p>
+            <span className="mt-4 text-sm font-semibold text-plum underline decoration-1 underline-offset-4 group-hover:decoration-2">{tile.cta}</span>
           </div>
-          <div className="pr-4 pt-4"><ProductImage src={tile.image} alt="" fallbackLabel=" " sizes="(min-width: 768px) 22vw, 42vw" className="h-full min-h-[200px] rounded-t-full" imgClassName="duration-700 group-hover:scale-105" /></div>
+          <div className="hidden pr-4 pt-4 min-[480px]:block"><ProductImage src={tile.image} alt="" fallbackLabel=" " sizes="(min-width: 768px) 22vw, 42vw" className="h-full min-h-[200px] rounded-t-full" imgClassName="duration-700 group-hover:scale-105" /></div>
         </Link>
       ))}
     </div>

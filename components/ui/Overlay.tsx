@@ -11,7 +11,7 @@ type Props = {
   labelledBy: string;
   children: ReactNode;
   /** "drawer-right" slides from the right; "modal" is centred (bottom sheet on mobile). */
-  variant?: "drawer-right" | "drawer-left" | "modal";
+  variant?: "drawer-right" | "drawer-left" | "modal" | "sheet";
 };
 
 /** Accessible dialog: focus trap, Escape to close, scroll lock, focus restore. */
@@ -67,7 +67,9 @@ export function Overlay({ open, onClose, labelledBy, children, variant = "modal"
       ? "absolute inset-y-0 right-0 flex w-full max-w-md flex-col bg-paper shadow-pop animate-slide-in"
       : variant === "drawer-left"
         ? "absolute inset-y-0 left-0 flex w-[86%] max-w-sm flex-col bg-paper shadow-pop animate-fade-up"
-        : "absolute inset-x-0 bottom-0 max-h-[92vh] overflow-y-auto rounded-t-3xl bg-paper shadow-pop animate-fade-up md:inset-auto md:left-1/2 md:top-1/2 md:w-[min(960px,92vw)] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-3xl";
+        : variant === "sheet"
+          ? "absolute inset-x-0 bottom-0 mx-auto max-h-[92dvh] max-w-md overflow-y-auto rounded-t-3xl bg-paper shadow-pop animate-fade-up"
+          : "absolute inset-x-0 bottom-0 max-h-[92vh] overflow-y-auto rounded-t-3xl bg-paper shadow-pop animate-fade-up md:inset-auto md:left-1/2 md:top-1/2 md:w-[min(960px,92vw)] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-3xl";
 
   return (
     <div className="fixed inset-0 z-50">

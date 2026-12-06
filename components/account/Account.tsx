@@ -97,7 +97,7 @@ function ProfileForm() {
       {field("name", tx("სახელი და გვარი", "Full name"), { autoComplete: "name", placeholder: tx("ნინო ბერიძე", "Nino Beridze") })}
       {field("phone", tx("მობილური", "Mobile"), { type: "tel", inputMode: "tel", autoComplete: "tel", placeholder: "+995 5XX XX XX XX", onFocus: () => !p.phone && setDraft({ ...p, phone: "+995 " }) })}
       {field("email", tx("ელ-ფოსტა", "Email"), { type: "email", inputMode: "email", autoComplete: "email", placeholder: "nino@example.ge" })}
-      <button type="submit" disabled={!draft} className="min-h-12 rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul disabled:bg-ink-3">{tx("ცვლილებების შენახვა", "Save changes")}</button>
+      <button type="submit" disabled={!draft} className="min-h-12 rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600 disabled:bg-market-3">{tx("ცვლილებების შენახვა", "Save changes")}</button>
     </form>
   );
 }
@@ -180,7 +180,7 @@ function Addresses() {
             {tx("ძირითადი მისამართი", "Default address")}
           </label>
           <div className="flex gap-2 sm:col-span-2">
-            <button type="submit" className="min-h-12 rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{tx("შენახვა", "Save")}</button>
+            <button type="submit" className="min-h-12 rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{tx("შენახვა", "Save")}</button>
             <button type="button" onClick={() => setEditing(null)} className="min-h-12 rounded-full px-5 font-semibold text-ink-2 hover:bg-paper-2">{tx("გაუქმება", "Cancel")}</button>
           </div>
         </form>
@@ -231,7 +231,7 @@ export function WishlistPage() {
           <span className="grid h-16 w-16 place-items-center rounded-full bg-rose-50 text-carmine"><HeartIcon size={28} /></span>
           <p className="font-display text-xl font-bold">{tx("სურვილების სია ცარიელია", "Your wishlist is empty")}</p>
           <p className="text-sm text-ink-3">{tx("დააჭირე გულს ნებისმიერ პროდუქტზე და აქ შეინახება.", "Tap the heart on any product to save it here.")}</p>
-          <Link href="/popular" className="mt-1 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{tx("პოპულარული პროდუქტები", "Popular products")}</Link>
+          <Link href="/popular" className="mt-1 inline-flex min-h-12 items-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{tx("პოპულარული პროდუქტები", "Popular products")}</Link>
         </div>
       ) : (
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
@@ -254,7 +254,7 @@ export function OrdersPage() {
           <span className="grid h-16 w-16 place-items-center rounded-full bg-sky-50 text-azul"><CartIcon size={28} /></span>
           <p className="font-display text-xl font-bold">{tx("შეკვეთები ჯერ არ გაქვს", "No orders yet")}</p>
           <p className="text-sm text-ink-3">{tx("გაფორმებული შეკვეთები და მათი სტატუსი აქ გამოჩნდება.", "Your orders and their status will appear here.")}</p>
-          <Link href="/deals" className="mt-1 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{tx("დღის შეთავაზებები", "Today's deals")}</Link>
+          <Link href="/deals" className="mt-1 inline-flex min-h-12 items-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{tx("დღის შეთავაზებები", "Today's deals")}</Link>
         </div>
       ) : (
         <ul className="space-y-3">

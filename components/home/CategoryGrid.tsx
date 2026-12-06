@@ -2,6 +2,7 @@
 
 import { ProductImage } from "@/components/product/ProductImage";
 import Link from "next/link";
+import { useState } from "react";
 import { useStore } from "@/components/providers/StoreProvider";
 import { CATEGORIES } from "@/lib/categories";
 import { PRODUCTS } from "@/lib/products";
@@ -9,17 +10,19 @@ import { isUnder } from "@/lib/taxonomy";
 import { Section } from "./Section";
 
 export function CategoryGrid() {
+  const [expanded, setExpanded] = useState(false);
   const { t, lang } = useStore();
   return (
-    <Section id="categories" title={t.shopByCategory} subtitle={t.shopByCategorySub}>
+    <Section id="categories" title={t.shopByCategory}>
       <ul
+        id="category-directory"
         aria-label={t.shopByCategory}
-        className="no-scrollbar -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-px-4 px-4 pb-1 sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-6 lg:gap-4 lg:overflow-visible lg:px-0"
+        className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6 lg:gap-4"
       >
-        {CATEGORIES.map((c) => {
+        {CATEGORIES.map((c, i) => {
           const count = PRODUCTS.filter((p) => isUnder(p.category, c.id)).length;
           return (
-            <li key={c.id} className="w-[148px] shrink-0 snap-start sm:w-[160px] lg:w-auto">
+            <li key={c.id} className={i >= 4 && !expanded ? "hidden lg:block" : ""}>
               <Link
                 href={`/category/${c.id}`}
                 className={`group flex h-full flex-col overflow-hidden rounded-[20px] ${c.tint} p-2 transition hover:-translate-y-0.5 hover:shadow-card`}
@@ -28,7 +31,7 @@ export function CategoryGrid() {
                   src={c.image}
                   alt=""
                   fallbackLabel={c.name[lang]}
-                  sizes="(min-width: 1024px) 16vw, 150px"
+                  sizes="(min-width: 1280px) 190px, (min-width: 1024px) 16vw, (min-width: 640px) 25vw, 46vw"
                   className="aspect-square rounded-t-full rounded-b-[14px]"
                   imgClassName="duration-700 group-hover:scale-105"
                 />
@@ -43,6 +46,19 @@ export function CategoryGrid() {
           );
         })}
       </ul>
+      {CATEGORIES.length > 4 && (
+        <button
+          type="button"
+          aria-expanded={expanded}
+          aria-controls="category-directory"
+          onClick={() => setExpanded(!expanded)}
+          className="mt-4 min-h-11 w-full rounded-full border border-ink/20 text-sm font-semibold text-ink hover:bg-paper-2 lg:hidden"
+        >
+          {expanded
+            ? (lang === "ka" ? "ნაკლების ჩვენება" : "Show fewer categories")
+            : (lang === "ka" ? `ყველა კატეგორია (${CATEGORIES.length})` : `Show all ${CATEGORIES.length} categories`)}
+        </button>
+      )}
     </Section>
   );
 }

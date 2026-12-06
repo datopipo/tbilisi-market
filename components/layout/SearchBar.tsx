@@ -9,7 +9,7 @@ import { formatPrice } from "@/lib/format";
 import { POPULAR_SEARCHES } from "@/lib/i18n";
 import { searchProducts } from "@/lib/products";
 
-export function SearchBar({ className = "", autoFocus }: { className?: string; autoFocus?: boolean }) {
+export function SearchBar({ className = "", autoFocus, flush = false }: { className?: string; autoFocus?: boolean; /** Borderless, for use inside the header's search band. */ flush?: boolean }) {
   const { lang, t, openQuickView } = useStore();
   const router = useRouter();
   const id = useId();
@@ -91,12 +91,14 @@ export function SearchBar({ className = "", autoFocus }: { className?: string; a
           e.preventDefault();
           submit();
         }}
-        className="flex h-12 items-center overflow-hidden rounded-full border-[1.5px] border-ink/80 bg-card transition focus-within:border-azul focus-within:shadow-[0_0_0_4px_rgb(43_87_136/0.14)]"
+        className={flush
+          ? "flex h-11 items-center overflow-hidden rounded-lg bg-card focus-within:ring-[3px] border border-plum/15 focus-within:ring-pom/30"
+          : "flex h-12 items-center overflow-hidden rounded-full border-[1.5px] border-ink/80 bg-card transition focus-within:border-azul focus-within:shadow-[0_0_0_4px_rgb(43_87_136/0.14)]"}
       >
         <label htmlFor={`${id}-input`} className="sr-only">
           {t.searchLabel}
         </label>
-        <SearchIcon className="ml-4 shrink-0 text-ink-3" />
+        {!flush && <SearchIcon className="ml-4 shrink-0 text-ink-3" />}
         <input
           ref={inputRef}
           id={`${id}-input`}
@@ -131,9 +133,15 @@ export function SearchBar({ className = "", autoFocus }: { className?: string; a
             <CloseIcon size={18} />
           </button>
         )}
-        <button type="submit" className="m-1 hidden h-10 rounded-full bg-ink px-5 text-sm font-semibold text-white hover:bg-azul sm:block">
-          {t.searchButton}
-        </button>
+        {flush ? (
+          <button type="submit" aria-label={t.searchButton} className="grid h-full w-12 shrink-0 place-items-center bg-butter text-plum hover:bg-butter-600">
+            <SearchIcon />
+          </button>
+        ) : (
+          <button type="submit" className="m-1 hidden h-10 rounded-full bg-buy px-5 text-sm font-semibold text-night hover:bg-buy-600 sm:block">
+            {t.searchButton}
+          </button>
+        )}
       </form>
 
       {expanded && (

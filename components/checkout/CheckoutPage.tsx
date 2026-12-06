@@ -155,7 +155,7 @@ export function CheckoutPage() {
         <span className="grid h-20 w-20 place-items-center rounded-full bg-rose-50 text-rose-700"><CartIcon size={34} /></span>
         <h1 className="mt-4 font-display text-2xl font-bold">{t.cartEmptyTitle}</h1>
         <p className="mt-2 text-ink-3">{tx("შეკვეთის გასაფორმებლად კალათაში პროდუქტი უნდა იყოს.", "Add something to your cart to check out.")}</p>
-        <Link href="/" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{t.continueShopping}</Link>
+        <Link href="/" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{t.continueShopping}</Link>
       </div>
     );
 
@@ -296,7 +296,7 @@ export function CheckoutPage() {
             </ul>
             <PromoCodeField />
             <p>{tx("ახლა გადასახდელი","Due now")}: {formatPrice(prepaid,lang)} · {tx("კურიერთან","Due to courier")}: {formatPrice(total-prepaid,lang)}</p>
-            <button type="submit" disabled={submitting} className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul disabled:opacity-70">
+            <button type="submit" disabled={submitting} className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600 disabled:opacity-70">
               {submitting ? tx("მუშავდება…", "Placing order…") : prepaid > 0 ? <><WalletIcon size={18} /> {tx(`გადახდა ${formatPrice(prepaid, lang)}`, `Pay ${formatPrice(prepaid, lang)}`)}</> : tx("შეკვეთის დადასტურება", "Place order")}
             </button>
             <p className="text-center text-xs text-ink-3">{tx("სადემონსტრაციო შეკვეთა — რეალური გადახდა და მიტანა არ მოხდება.", "Demo order: no real payment or delivery happens.")}</p>

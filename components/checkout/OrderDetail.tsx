@@ -50,7 +50,7 @@ export function OrderDetail({ id, inAccount }: { id: string; inAccount?: boolean
       <div className="mx-auto flex max-w-xl flex-col items-center px-4 py-20 text-center">
         <h1 className="font-display text-2xl font-bold">{tx("შეკვეთა ვერ მოიძებნა", "Order not found")}</h1>
         <p className="mt-2 text-ink-3">{tx(`შეკვეთა ${id} ამ მოწყობილობაზე არ არის შენახული. სადემო შეკვეთები ინახება მხოლოდ იმ ბრაუზერში, სადაც გაფორმდა.`, `Order ${id} isn't saved on this device. Check that you are using the browser session that placed this order.`)}</p>
-        <Link href="/account/orders" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{tx("ჩემი შეკვეთები", "My orders")}</Link>
+        <Link href="/account/orders" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{tx("ჩემი შეკვეთები", "My orders")}</Link>
       </div>
     );
 
@@ -155,7 +155,7 @@ export function OrderDetail({ id, inAccount }: { id: string; inAccount?: boolean
               <div className="flex justify-between border-t border-line pt-2 text-base font-bold"><dt>{t.total}</dt><dd>{formatPrice(order.total, lang)}</dd></div>
             </dl>
           </div>
-          <Link href="/" className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-ink px-6 font-semibold text-white hover:bg-azul">{t.continueShopping}</Link>
+          <Link href="/" className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-buy px-6 font-semibold text-night hover:bg-buy-600">{t.continueShopping}</Link>
           <Link href="/account/orders" className="inline-flex min-h-11 w-full items-center justify-center text-sm font-semibold text-azul hover:underline">{tx("ყველა შეკვეთა", "All orders")}</Link>
         </aside>
       </div>

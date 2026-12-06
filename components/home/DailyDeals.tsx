@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useStore } from "@/components/providers/StoreProvider";
 import { ClockIcon } from "@/components/ui/icons";
 import { ProductRail } from "./ProductRail";
+import { inStock } from "./ProductSections";
 import { Section } from "./Section";
 import { useProducts } from "./useProducts";
 
@@ -39,9 +40,9 @@ function Countdown() {
       <span className="flex items-center gap-1 text-ink-3"><ClockIcon size={16} /> {t.endsIn}</span>
       <span className="flex items-center gap-1" aria-hidden="true">
         {parts.map((p, i) => (
-          <span key={i} className="flex items-baseline gap-0.5 rounded-lg bg-ink px-2 py-1 font-mono text-sm font-bold tabular-nums text-white">
+          <span key={i} className="flex items-baseline gap-0.5 rounded-lg bg-plum px-2 py-1 font-mono text-sm font-bold tabular-nums text-white">
             {p}
-            <span className="font-sans text-[11px] font-medium text-white/80">{units[i]}</span>
+            <span className="font-sans text-xs font-medium text-white/85">{units[i]}</span>
           </span>
         ))}
       </span>
@@ -59,7 +60,7 @@ export function DailyDeals() {
         loading={state.status === "loading"}
         error={state.status === "error"}
         onRetry={retry}
-        products={state.status === "ready" ? state.products : undefined}
+        products={state.status === "ready" ? inStock(state.products) : undefined}
       />
     </Section>
   );

@@ -30,7 +30,7 @@ export function ProductRail({ products, loading, error, onRetry, label }: Props)
         <AlertIcon size={28} className="text-carmine" />
         <p className="font-semibold text-ink">{t.loadError}</p>
         {onRetry && (
-          <button type="button" onClick={onRetry} className="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white hover:bg-azul">
+          <button type="button" onClick={onRetry} className="rounded-full bg-buy px-5 py-2.5 text-sm font-semibold text-night hover:bg-buy-600">
             {t.retry}
           </button>
         )}

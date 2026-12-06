@@ -53,7 +53,7 @@ export function DeliveryStrip() {
                   <label
                     key={d.id}
                     className={`cursor-pointer rounded-full border px-4 py-3 text-sm transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-azul has-[:focus-visible]:ring-offset-2 ${
-                      selected ? "border-azul bg-ink text-white shadow-sm" : "border-line bg-paper text-ink hover:border-ink-3"
+                      selected ? "border-plum bg-plum text-white shadow-sm" : "border-line bg-paper text-ink hover:border-ink-3"
                     }`}
                   >
                     <input type="radio" name="delivery-district" value={d.id} checked={selected} onChange={() => setDistrictId(d.id)} className="sr-only" />
