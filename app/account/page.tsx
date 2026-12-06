@@ -1,7 +1,6 @@
-import { ProfileAndAddresses } from "@/components/account/Account";
+import { redirect } from "next/navigation";
 
-export const metadata = { title: "ჩემი ანგარიში", robots: { index: false } };
-
+/** The profile & addresses page is retired: "Account" now opens the sign-in pop-up instead. */
 export default function Page() {
-  return <ProfileAndAddresses />;
+  redirect("/?signin=open");
 }

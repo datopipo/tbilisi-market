@@ -71,7 +71,7 @@ export function OrderDetail({ id, inAccount }: { id: string; inAccount?: boolean
 
   return (
     <div className="mx-auto max-w-5xl px-4 pt-5 sm:px-6 sm:pt-8">
-      <Breadcrumbs items={[{ label: t.account, href: "/account" }, { label: tx("შეკვეთები", "Orders"), href: "/account/orders" }, { label: order.id }]} />
+      <Breadcrumbs items={[{ label: t.account, href: "/account/orders" }, { label: tx("შეკვეთები", "Orders"), href: "/account/orders" }, { label: order.id }]} />
 
       {fresh && (
         <div className="mt-4 flex items-start gap-4 rounded-[28px] bg-mint p-5 sm:p-6">

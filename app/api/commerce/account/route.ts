@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { sameOrigin } from '@/lib/admin/auth';
 import { customerIdentity, CUSTOMER_COOKIE, newCustomer, ownerHash, enabled } from '@/lib/commerce/auth';
 import { accountId, matches, passwordHash } from '@/lib/commerce/accounts';
+import { googleConfigured } from '@/lib/commerce/google';
 import { isStorageError, readCommerce, transact } from '@/lib/commerce/store';
 import { clearFailures, clientIp, recordFailure, retryAfter } from '@/lib/rate-limit';
 
@@ -23,11 +24,12 @@ export async function POST(req:NextRequest){return guarded(()=>postAccount(req))
 export async function DELETE(req:NextRequest){return guarded(()=>deleteAccount(req));}
 async function getAccount(req:NextRequest){
   if(!enabled()) return json({error:'Accounts are unavailable.'},503);
+  const google=googleConfigured();
   const token=customerIdentity(req);
-  if(!token) return json({email:null});
+  if(!token) return json({email:null,google});
   const {data}=await readCommerce();
   const id=accountId(data,token);
-  return json({email:id?data.customers?.[id]?.email:null});
+  return json({email:id?data.customers?.[id]?.email:null,google});
 }
 async function postAccount(req:NextRequest){
   if(!sameOrigin(req)) return json({error:'Invalid origin.'},403);

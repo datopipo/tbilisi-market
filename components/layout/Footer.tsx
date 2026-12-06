@@ -94,7 +94,7 @@ export function Footer() {
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Link href="/" className="inline-flex min-h-11 items-center gap-0" aria-label={t.brand}>
-              <BrandLogo height={62} />
+              <BrandLogo height={72} />
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-2">{t.footerAbout}</p>
             <ul className="mt-3 space-y-1 text-sm text-ink-2">

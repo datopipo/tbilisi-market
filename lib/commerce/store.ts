@@ -9,7 +9,8 @@ import type { ShopSettings } from "@/components/market/useMarket";
 import { withTimeout } from "@/lib/with-timeout";
 export type StoredOrder = { order: Order; owner: string; requestId: string; fingerprint: string };
 export type Commerce = {
-  customers?: Record<string,{id:string;email:string;hash:string}>;
+  /** hash is empty for accounts that only sign in with Google; google holds Google's account id. */
+  customers?: Record<string,{id:string;email:string;hash:string;google?:string}>;
   customerSessions?: Record<string,{user:string;expires:number}>;
   orders: StoredOrder[];
   progress?: Record<string,{stage:string;attempts:number;refundDue?:number}>;

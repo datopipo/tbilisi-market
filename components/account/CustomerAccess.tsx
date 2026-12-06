@@ -40,7 +40,7 @@ export function CustomerAccess({ children }: { children: ReactNode }) {
       // The session changed: clear this browser's copies so the account's data is loaded fresh.
       for (const key of ["tm:profile", "tm:addresses", "tm:orders", "tm:wishlist", "tm:market", "tm:recent"]) localStorage.removeItem(key);
       sessionStorage.removeItem("tm:checkout-request");
-      window.location.replace("/account");
+      window.location.replace("/account/orders");
     } catch (e) {
       setError(e instanceof Error && e.message ? e.message : tx("კავშირი ვერ დამყარდა.", "Couldn't connect."));
       setBusy(false);

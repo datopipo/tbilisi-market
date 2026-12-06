@@ -20,25 +20,23 @@ export function AccountShell({ title, children }: { title: string; children: Rea
   const { t, tx, profile, wishlist, orders, hydrated } = useStore();
   const path = usePathname();
   const tabs = [
-    { href: "/account", label: tx("პროფილი და მისამართები", "Profile & addresses"), icon: UserIcon },
     { href: "/account/wishlist", label: `${t.wishlist}${hydrated && wishlist.length ? ` (${wishlist.length})` : ""}`, icon: HeartIcon },
     { href: "/account/orders", label: `${tx("შეკვეთები", "Orders")}${hydrated && orders.length ? ` (${orders.length})` : ""}`, icon: CartIcon },
   ];
   return (
     <div className="mx-auto max-w-6xl px-4 pt-5 sm:px-6 sm:pt-8">
-      <Breadcrumbs items={[{ label: t.account, href: path === "/account" ? undefined : "/account" }, ...(path === "/account" ? [] : [{ label: title }])]} />
+      <Breadcrumbs items={[{ label: t.account }, { label: title }]} />
       <div className="mt-3 flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="font-display text-[26px] font-bold tracking-tight sm:text-4xl">{title}</h1>
           <p className="mt-1 text-sm text-ink-3">
-            {hydrated && profile.name ? tx(`გამარჯობა, ${profile.name.split(" ")[0]}! `, `Hello, ${profile.name.split(" ")[0]}! `) : ""}
-            {tx("მისამართები და პროფილის ფორმა ინახება ამ მოწყობილობაზე.", "Addresses and profile details are saved on this device.")}
+            {hydrated && profile.name ? tx(`გამარჯობა, ${profile.name.split(" ")[0]}!`, `Hello, ${profile.name.split(" ")[0]}!`) : ""}
           </p>
         </div>
       </div>
       <nav aria-label={t.account} className="no-scrollbar -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
         {tabs.map(({ href, label, icon: Icon }) => {
-          const active = path === href || (href !== "/account" && path.startsWith(href));
+          const active = path.startsWith(href);
           return (
             <Link key={href} href={href} aria-current={active ? "page" : undefined} className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold ${active ? "border-ink bg-ink text-white" : "border-line bg-card text-ink hover:border-ink-3"}`}>
               <Icon size={16} /> {label}
